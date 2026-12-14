@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/waHAHJIAHAO/QAQA",
+  "commit": "013a25a1d3b899e53c7de1965f2fa6575b624737",
+  "license": "Apache-2.0",
+  "original_sha256": {
+    "realize_data.py": "056d7f0a97bdc767d225b64fbc027638673f08c83a08ce43935a58bfcce63823",
+    "upper_lower.py": "65a7ffb5fb95dec80ce3b2886978aee37be69e3275895b32fcbd4134e8ab6c0c",
+    "realize_fastdtw.py": "27a4e67282e3f43dc59a637087eee7b8a590ff9e9a2f098c84cffa2995c50440"
+  },
+  "changes": {
+    "upper_lower.py": "将CRLF统一为LF；仅将realize.realize_data改为相对导入",
+    "realize_fastdtw.py": "将CRLF统一为LF；为pose_sub、dtw、fastdtw增加可选threshold参数并传递；None保留原行为；不改距离、路径或原始帧评分公式"
+  }
+}

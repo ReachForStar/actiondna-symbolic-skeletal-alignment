@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmpose/rtmdet_m_8xb32-100e_coco-obj365-person-235e8209.pth",
+    "path": ".venv-qaqa/models/rtmdet_m_8xb32-100e_coco-obj365-person-235e8209.pth",
+    "sha256": "235e820939cb2ff33c505441e71f7e9532958c281636a963c6829d100867aed9",
+    "bytes": 99021988
+  },
+  "pose2d": {
+    "url": "https://download.openmmlab.com/mmpose/v1/body_2d_keypoint/topdown_heatmap/coco/td-hm_resnetv1d50_8xb64-210e_coco-256x192-27545d63_20221020.pth",
+    "path": ".venv-qaqa/models/td-hm_resnetv1d50_8xb64-210e_coco-256x192-27545d63_20221020.pth",
+    "sha256": "27545d6381a56759586d8942406c0d7959d10a35e31ed6c73a1efe2fc677ee79",
+    "bytes": 143160321
+  },
+  "pose3d": {
+    "url": "https://download.openmmlab.com/mmpose/body3d/videopose/videopose_h36m_243frames_fullconv_supervised_cpn_ft-88f5abbb_20210527.pth",
+    "path": ".venv-qaqa/models/videopose_h36m_243frames_fullconv_supervised_cpn_ft-88f5abbb_20210527.pth",
+    "sha256": "88f5abbb4e37499781d5646665f7c46b521d139b7fb54d182913c19a76b9c6de",
+    "bytes": 67901991
+  }
+}
