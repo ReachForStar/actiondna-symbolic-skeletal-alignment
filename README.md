@@ -6,7 +6,7 @@ Code and example inputs for the paper
 
 ActionDNA compares a movement with a demonstration of the same action class. It encodes normalized 2D keypoint displacements as directional symbols and aligns the resulting sequences to calculate keypoint, body-part, and overall scores. The encoding preserves frame indices so a reader can examine where a symbolic difference occurred in the original recording.
 
-[Overview](#overview) · [Repository structure](#repository-structure) · [Data availability](#data-availability) · [Installation](#installation) · [Quick start](#run-the-examples) · [Full reproduction](#reproduce-the-paper-experiments-from-keypoints) · [Results](#results) · [Citation](#citation)
+[Overview](#overview) · [Repository structure](#repository-structure) · [Data availability](#data-availability) · [Installation](#installation) · [Quick start](#run-the-examples) · [Full reproduction](#reproduce-the-paper-experiments-from-keypoints) · [Results](#results)
 
 ## Overview
 
@@ -119,10 +119,6 @@ Each row represents a single reference–query pair. The example scores are for 
 ### Manuscript results
 
 On 87 Baduanjin test videos, ActionDNA had an MAE of 13.642 and an RMSE of 17.472 against dataset-provided reference scores. Direct coordinate matching and the two mean prediction baselines had lower errors on both metrics. The Wuqinxi experiment used the Baduanjin parameters to run the pipeline on 286 videos across six action classes. See the manuscript for the full comparisons and limitations.
-
-## Citation
-
-Yongxiang Xu, Yili Shen, Jing Chang, Zhaohang Teng, Luyao Zhang, Peng Wang, Jianhua Shu, and Junling Kan. *ActionDNA: Knowledge representation for symbolic skeletal sequence alignment and traceable action quality assessment*. Manuscript.
 
 ## License
 
