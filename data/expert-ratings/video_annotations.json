@@ -1,0 +1,3752 @@
+[
+  {
+    "videoId": "standard_0",
+    "label": "0",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_1",
+    "label": "1",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_2",
+    "label": "2",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_3",
+    "label": "3",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_4",
+    "label": "4",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_5",
+    "label": "5",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_6",
+    "label": "6",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_7",
+    "label": "7",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_8",
+    "label": "8",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_9",
+    "label": "9",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_10",
+    "label": "10",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_11",
+    "label": "11",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_12",
+    "label": "12",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "standard_13",
+    "label": "13",
+    "standardSocre": "1.000000"
+  },
+  {
+    "videoId": "reference_0",
+    "label": "0",
+    "standardSocre": "0.871667"
+  },
+  {
+    "videoId": "动作0-1-43",
+    "label": "0",
+    "standardSocre": "0.490000"
+  },
+  {
+    "videoId": "动作0-1-24",
+    "label": "0",
+    "standardSocre": "0.535000"
+  },
+  {
+    "videoId": "动作0-1-5",
+    "label": "0",
+    "standardSocre": "0.606667"
+  },
+  {
+    "videoId": "动作0-10-1",
+    "label": "0",
+    "standardSocre": "0.780000"
+  },
+  {
+    "videoId": "动作0-10-17",
+    "label": "0",
+    "standardSocre": "0.673333"
+  },
+  {
+    "videoId": "动作0-10-3",
+    "label": "0",
+    "standardSocre": "0.631667"
+  },
+  {
+    "videoId": "动作0-10-31",
+    "label": "0",
+    "standardSocre": "0.695000"
+  },
+  {
+    "videoId": "动作0-10-45",
+    "label": "0",
+    "standardSocre": "0.690000"
+  },
+  {
+    "videoId": "动作0-11-1",
+    "label": "0",
+    "standardSocre": "0.715000"
+  },
+  {
+    "videoId": "动作0-11-2",
+    "label": "0",
+    "standardSocre": "0.791667"
+  },
+  {
+    "videoId": "动作0-11-27",
+    "label": "0",
+    "standardSocre": "0.768333"
+  },
+  {
+    "videoId": "动作0-11-28",
+    "label": "0",
+    "standardSocre": "0.595000"
+  },
+  {
+    "videoId": "动作0-12-1",
+    "label": "0",
+    "standardSocre": "0.901667"
+  },
+  {
+    "videoId": "动作0-11-31",
+    "label": "0",
+    "standardSocre": "0.720000"
+  },
+  {
+    "videoId": "动作0-12-2",
+    "label": "0",
+    "standardSocre": "0.851667"
+  },
+  {
+    "videoId": "动作0-12-3 ",
+    "label": "0",
+    "standardSocre": "0.706667"
+  },
+  {
+    "videoId": "动作0-12-42",
+    "label": "0",
+    "standardSocre": "0.593333"
+  },
+  {
+    "videoId": "动作0-12-43",
+    "label": "0",
+    "standardSocre": "0.720000"
+  },
+  {
+    "videoId": "动作0-13-1",
+    "label": "0",
+    "standardSocre": "0.765000"
+  },
+  {
+    "videoId": "动作0-13-2",
+    "label": "0",
+    "standardSocre": "0.733333"
+  },
+  {
+    "videoId": "动作0-3-24",
+    "label": "0",
+    "standardSocre": "0.865000"
+  },
+  {
+    "videoId": "动作0-3-25",
+    "label": "0",
+    "standardSocre": "0.823333"
+  },
+  {
+    "videoId": "动作0-3-29",
+    "label": "0",
+    "standardSocre": "0.776667"
+  },
+  {
+    "videoId": "动作0-4-1",
+    "label": "0",
+    "standardSocre": "0.725000"
+  },
+  {
+    "videoId": "动作0-4-2",
+    "label": "0",
+    "standardSocre": "0.821667"
+  },
+  {
+    "videoId": "动作0-4-29",
+    "label": "0",
+    "standardSocre": "0.850000"
+  },
+  {
+    "videoId": "动作0-4-43",
+    "label": "0",
+    "standardSocre": "0.513333"
+  },
+  {
+    "videoId": "动作0-4-44",
+    "label": "0",
+    "standardSocre": "0.560000"
+  },
+  {
+    "videoId": "动作0-5-1",
+    "label": "0",
+    "standardSocre": "0.561667"
+  },
+  {
+    "videoId": "动作0-5-15",
+    "label": "0",
+    "standardSocre": "0.660000"
+  },
+  {
+    "videoId": "动作0-5-29",
+    "label": "0",
+    "standardSocre": "0.663333"
+  },
+  {
+    "videoId": "动作0-5-43",
+    "label": "0",
+    "standardSocre": "0.620000"
+  },
+  {
+    "videoId": "动作0-5-69",
+    "label": "0",
+    "standardSocre": "0.705000"
+  },
+  {
+    "videoId": "动作0-5-70",
+    "label": "0",
+    "standardSocre": "0.653333"
+  },
+  {
+    "videoId": "动作0-6-16",
+    "label": "0",
+    "standardSocre": "0.693333"
+  },
+  {
+    "videoId": "动作0-5-97",
+    "label": "0",
+    "standardSocre": "0.806667"
+  },
+  {
+    "videoId": "动作0-6-2",
+    "label": "0",
+    "standardSocre": "0.718333"
+  },
+  {
+    "videoId": "动作0-6-30",
+    "label": "0",
+    "standardSocre": "0.826667"
+  },
+  {
+    "videoId": "动作0-8-22",
+    "label": "0",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作0-8-23",
+    "label": "0",
+    "standardSocre": "0.748333"
+  },
+  {
+    "videoId": "动作0-8-24",
+    "label": "0",
+    "standardSocre": "0.733333"
+  },
+  {
+    "videoId": "动作0-8-64",
+    "label": "0",
+    "standardSocre": "0.820000"
+  },
+  {
+    "videoId": "动作0-8-65",
+    "label": "0",
+    "standardSocre": "0.770000"
+  },
+  {
+    "videoId": "动作0-9-1",
+    "label": "0",
+    "standardSocre": "0.646667"
+  },
+  {
+    "videoId": "动作0-9-2",
+    "label": "0",
+    "standardSocre": "0.656667"
+  },
+  {
+    "videoId": "动作0-9-29",
+    "label": "0",
+    "standardSocre": "0.761667"
+  },
+  {
+    "videoId": "动作0-9-30",
+    "label": "0",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作0-9-31",
+    "label": "0",
+    "standardSocre": "0.743333"
+  },
+  {
+    "videoId": "reference_1",
+    "label": "1",
+    "standardSocre": "0.681667"
+  },
+  {
+    "videoId": "动作1-1-14",
+    "label": "1",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作1-1-29",
+    "label": "1",
+    "standardSocre": "0.730000"
+  },
+  {
+    "videoId": "动作1-1-36",
+    "label": "1",
+    "standardSocre": "0.773333"
+  },
+  {
+    "videoId": "动作1-10-18",
+    "label": "1",
+    "standardSocre": "0.620000"
+  },
+  {
+    "videoId": "动作1-10-2",
+    "label": "1",
+    "standardSocre": "0.745000"
+  },
+  {
+    "videoId": "动作1-10-32",
+    "label": "1",
+    "standardSocre": "0.682000"
+  },
+  {
+    "videoId": "动作1-10-4",
+    "label": "1",
+    "standardSocre": "0.576000"
+  },
+  {
+    "videoId": "动作1-10-46",
+    "label": "1",
+    "standardSocre": "0.660000"
+  },
+  {
+    "videoId": "动作1-11-29",
+    "label": "1",
+    "standardSocre": "0.661667"
+  },
+  {
+    "videoId": "动作1-11-3",
+    "label": "1",
+    "standardSocre": "0.615000"
+  },
+  {
+    "videoId": "动作1-11-30",
+    "label": "1",
+    "standardSocre": "0.793333"
+  },
+  {
+    "videoId": "动作1-11-31",
+    "label": "1",
+    "standardSocre": "0.715000"
+  },
+  {
+    "videoId": "动作1-11-4",
+    "label": "1",
+    "standardSocre": "0.628333"
+  },
+  {
+    "videoId": "动作1-12-4",
+    "label": "1",
+    "standardSocre": "0.731667"
+  },
+  {
+    "videoId": "动作1-12-44",
+    "label": "1",
+    "standardSocre": "0.588333"
+  },
+  {
+    "videoId": "动作1-12-5",
+    "label": "1",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作1-12-6",
+    "label": "1",
+    "standardSocre": "0.790000"
+  },
+  {
+    "videoId": "动作1-12-68",
+    "label": "1",
+    "standardSocre": "0.686667"
+  },
+  {
+    "videoId": "动作1-13-3",
+    "label": "1",
+    "standardSocre": "0.573333"
+  },
+  {
+    "videoId": "动作1-13-4",
+    "label": "1",
+    "standardSocre": "0.753333"
+  },
+  {
+    "videoId": "动作1-3-31",
+    "label": "1",
+    "standardSocre": "0.803333"
+  },
+  {
+    "videoId": "动作1-3-40",
+    "label": "1",
+    "standardSocre": "0.866667"
+  },
+  {
+    "videoId": "动作1-3-7",
+    "label": "1",
+    "standardSocre": "0.763333"
+  },
+  {
+    "videoId": "动作1-4-3",
+    "label": "1",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作1-4-30",
+    "label": "1",
+    "standardSocre": "0.780000"
+  },
+  {
+    "videoId": "动作1-4-4",
+    "label": "1",
+    "standardSocre": "0.786667"
+  },
+  {
+    "videoId": "动作1-4-45",
+    "label": "1",
+    "standardSocre": "0.720000"
+  },
+  {
+    "videoId": "动作1-4-46",
+    "label": "1",
+    "standardSocre": "0.783333"
+  },
+  {
+    "videoId": "动作1-5-16",
+    "label": "1",
+    "standardSocre": "0.801667"
+  },
+  {
+    "videoId": "动作1-5-2",
+    "label": "1",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作1-5-30",
+    "label": "1",
+    "standardSocre": "0.778333"
+  },
+  {
+    "videoId": "动作1-5-44",
+    "label": "1",
+    "standardSocre": "0.690000"
+  },
+  {
+    "videoId": "动作1-5-71",
+    "label": "1",
+    "standardSocre": "0.722000"
+  },
+  {
+    "videoId": "动作1-5-72",
+    "label": "1",
+    "standardSocre": "0.765000"
+  },
+  {
+    "videoId": "动作1-5-98",
+    "label": "1",
+    "standardSocre": "0.808333"
+  },
+  {
+    "videoId": "动作1-6-17",
+    "label": "1",
+    "standardSocre": "0.690000"
+  },
+  {
+    "videoId": "动作1-6-3",
+    "label": "1",
+    "standardSocre": "0.778000"
+  },
+  {
+    "videoId": "动作1-6-31",
+    "label": "1",
+    "standardSocre": "0.591667"
+  },
+  {
+    "videoId": "动作1-8-25",
+    "label": "1",
+    "standardSocre": "0.655000"
+  },
+  {
+    "videoId": "动作1-8-26",
+    "label": "1",
+    "standardSocre": "0.726667"
+  },
+  {
+    "videoId": "动作1-8-27",
+    "label": "1",
+    "standardSocre": "0.658333"
+  },
+  {
+    "videoId": "动作1-8-66",
+    "label": "1",
+    "standardSocre": "0.678333"
+  },
+  {
+    "videoId": "动作1-8-67",
+    "label": "1",
+    "standardSocre": "0.650000"
+  },
+  {
+    "videoId": "动作1-9-3",
+    "label": "1",
+    "standardSocre": "0.686000"
+  },
+  {
+    "videoId": "动作1-9-32",
+    "label": "1",
+    "standardSocre": "0.756667"
+  },
+  {
+    "videoId": "动作1-9-33",
+    "label": "1",
+    "standardSocre": "0.813333"
+  },
+  {
+    "videoId": "动作1-9-34",
+    "label": "1",
+    "standardSocre": "0.680000"
+  },
+  {
+    "videoId": "动作1-9-4",
+    "label": "1",
+    "standardSocre": "0.618333"
+  },
+  {
+    "videoId": "reference_10",
+    "label": "10",
+    "standardSocre": "0.840000"
+  },
+  {
+    "videoId": "动作10-1-13",
+    "label": "10",
+    "standardSocre": "0.738571"
+  },
+  {
+    "videoId": "动作10-1-2",
+    "label": "10",
+    "standardSocre": "0.825714"
+  },
+  {
+    "videoId": "动作10-1-8",
+    "label": "10",
+    "standardSocre": "0.764286"
+  },
+  {
+    "videoId": "动作10-10-13",
+    "label": "10",
+    "standardSocre": "0.685714"
+  },
+  {
+    "videoId": "动作10-10-27",
+    "label": "10",
+    "standardSocre": "0.717143"
+  },
+  {
+    "videoId": "动作10-10-41",
+    "label": "10",
+    "standardSocre": "0.722857"
+  },
+  {
+    "videoId": "动作10-10-54",
+    "label": "10",
+    "standardSocre": "0.764286"
+  },
+  {
+    "videoId": "动作10-11-21",
+    "label": "10",
+    "standardSocre": "0.698571"
+  },
+  {
+    "videoId": "动作10-11-22",
+    "label": "10",
+    "standardSocre": "0.758571"
+  },
+  {
+    "videoId": "动作10-11-57",
+    "label": "10",
+    "standardSocre": "0.612857"
+  },
+  {
+    "videoId": "动作10-11-58",
+    "label": "10",
+    "standardSocre": "0.705714"
+  },
+  {
+    "videoId": "动作10-11-59",
+    "label": "10",
+    "standardSocre": "0.727143"
+  },
+  {
+    "videoId": "动作10-12-31",
+    "label": "10",
+    "standardSocre": "0.615714"
+  },
+  {
+    "videoId": "动作10-12-32",
+    "label": "10",
+    "standardSocre": "0.814286"
+  },
+  {
+    "videoId": "动作10-12-33",
+    "label": "10",
+    "standardSocre": "0.797143"
+  },
+  {
+    "videoId": "动作10-12-62",
+    "label": "10",
+    "standardSocre": "0.711429"
+  },
+  {
+    "videoId": "动作10-12-63",
+    "label": "10",
+    "standardSocre": "0.725714"
+  },
+  {
+    "videoId": "动作10-13-22",
+    "label": "10",
+    "standardSocre": "0.634286"
+  },
+  {
+    "videoId": "动作10-13-23",
+    "label": "10",
+    "standardSocre": "0.627143"
+  },
+  {
+    "videoId": "动作10-3-15",
+    "label": "10",
+    "standardSocre": "0.770000"
+  },
+  {
+    "videoId": "动作10-3-3",
+    "label": "10",
+    "standardSocre": "0.775714"
+  },
+  {
+    "videoId": "动作10-3-32",
+    "label": "10",
+    "standardSocre": "0.832857"
+  },
+  {
+    "videoId": "动作10-4-21",
+    "label": "10",
+    "standardSocre": "0.732857"
+  },
+  {
+    "videoId": "动作10-4-22",
+    "label": "10",
+    "standardSocre": "0.694286"
+  },
+  {
+    "videoId": "动作10-4-39",
+    "label": "10",
+    "standardSocre": "0.586667"
+  },
+  {
+    "videoId": "动作10-4-63",
+    "label": "10",
+    "standardSocre": "0.678571"
+  },
+  {
+    "videoId": "动作10-4-64",
+    "label": "10",
+    "standardSocre": "0.778571"
+  },
+  {
+    "videoId": "动作10-5-11",
+    "label": "10",
+    "standardSocre": "0.754286"
+  },
+  {
+    "videoId": "动作10-5-107",
+    "label": "10",
+    "standardSocre": "0.808571"
+  },
+  {
+    "videoId": "动作10-5-25",
+    "label": "10",
+    "standardSocre": "0.712857"
+  },
+  {
+    "videoId": "动作10-5-39",
+    "label": "10",
+    "standardSocre": "0.755714"
+  },
+  {
+    "videoId": "动作10-5-53",
+    "label": "10",
+    "standardSocre": "0.684286"
+  },
+  {
+    "videoId": "动作10-5-65",
+    "label": "10",
+    "standardSocre": "0.775714"
+  },
+  {
+    "videoId": "动作10-5-90",
+    "label": "10",
+    "standardSocre": "0.684286"
+  },
+  {
+    "videoId": "动作10-5-89",
+    "label": "10",
+    "standardSocre": "0.754286"
+  },
+  {
+    "videoId": "动作10-6-12",
+    "label": "10",
+    "standardSocre": "0.757143"
+  },
+  {
+    "videoId": "动作10-6-26",
+    "label": "10",
+    "standardSocre": "0.770000"
+  },
+  {
+    "videoId": "动作10-8-10",
+    "label": "10",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作10-6-39",
+    "label": "10",
+    "standardSocre": "0.785714"
+  },
+  {
+    "videoId": "动作10-8-14",
+    "label": "10",
+    "standardSocre": "0.732857"
+  },
+  {
+    "videoId": "动作10-8-52",
+    "label": "10",
+    "standardSocre": "0.708571"
+  },
+  {
+    "videoId": "动作10-8-53",
+    "label": "10",
+    "standardSocre": "0.602857"
+  },
+  {
+    "videoId": "动作10-8-54",
+    "label": "10",
+    "standardSocre": "0.791429"
+  },
+  {
+    "videoId": "动作10-9-21",
+    "label": "10",
+    "standardSocre": "0.641429"
+  },
+  {
+    "videoId": "动作10-9-22",
+    "label": "10",
+    "standardSocre": "0.737143"
+  },
+  {
+    "videoId": "动作10-9-59",
+    "label": "10",
+    "standardSocre": "0.847143"
+  },
+  {
+    "videoId": "动作10-9-60",
+    "label": "10",
+    "standardSocre": "0.721429"
+  },
+  {
+    "videoId": "41-动作11",
+    "label": "11",
+    "standardSocre": "0.802500"
+  },
+  {
+    "videoId": "动作10-9-61",
+    "label": "10",
+    "standardSocre": "0.735714"
+  },
+  {
+    "videoId": "reference_11",
+    "label": "11",
+    "standardSocre": "0.606250"
+  },
+  {
+    "videoId": "动作11-1-15",
+    "label": "11",
+    "standardSocre": "0.782500"
+  },
+  {
+    "videoId": "动作11-1-20",
+    "label": "11",
+    "standardSocre": "0.642500"
+  },
+  {
+    "videoId": "动作11-10-14",
+    "label": "11",
+    "standardSocre": "0.706250"
+  },
+  {
+    "videoId": "动作11-10-28",
+    "label": "11",
+    "standardSocre": "0.821250"
+  },
+  {
+    "videoId": "动作11-10-42",
+    "label": "11",
+    "standardSocre": "0.627500"
+  },
+  {
+    "videoId": "动作11-10-55",
+    "label": "11",
+    "standardSocre": "0.650000"
+  },
+  {
+    "videoId": "动作11-11-23",
+    "label": "11",
+    "standardSocre": "0.653750"
+  },
+  {
+    "videoId": "动作11-11-24",
+    "label": "11",
+    "standardSocre": "0.871250"
+  },
+  {
+    "videoId": "动作11-11-60",
+    "label": "11",
+    "standardSocre": "0.481250"
+  },
+  {
+    "videoId": "动作11-11-61",
+    "label": "11",
+    "standardSocre": "0.527500"
+  },
+  {
+    "videoId": "动作11-11-62",
+    "label": "11",
+    "standardSocre": "0.780000"
+  },
+  {
+    "videoId": "动作11-12-34",
+    "label": "11",
+    "standardSocre": "0.772500"
+  },
+  {
+    "videoId": "动作11-12-35",
+    "label": "11",
+    "standardSocre": "0.862500"
+  },
+  {
+    "videoId": "动作11-12-36",
+    "label": "11",
+    "standardSocre": "0.803750"
+  },
+  {
+    "videoId": "动作11-12-64",
+    "label": "11",
+    "standardSocre": "0.800000"
+  },
+  {
+    "videoId": "动作11-12-65",
+    "label": "11",
+    "standardSocre": "0.643750"
+  },
+  {
+    "videoId": "动作11-13-24",
+    "label": "11",
+    "standardSocre": "0.541250"
+  },
+  {
+    "videoId": "动作11-13-25",
+    "label": "11",
+    "standardSocre": "0.770000"
+  },
+  {
+    "videoId": "动作11-3-23",
+    "label": "11",
+    "standardSocre": "0.595000"
+  },
+  {
+    "videoId": "动作11-3-4",
+    "label": "11",
+    "standardSocre": "0.628750"
+  },
+  {
+    "videoId": "动作11-3-5",
+    "label": "11",
+    "standardSocre": "0.571250"
+  },
+  {
+    "videoId": "动作11-4-23",
+    "label": "11",
+    "standardSocre": "0.511250"
+  },
+  {
+    "videoId": "动作11-4-24",
+    "label": "11",
+    "standardSocre": "0.787500"
+  },
+  {
+    "videoId": "动作11-4-40",
+    "label": "11",
+    "standardSocre": "0.695000"
+  },
+  {
+    "videoId": "动作11-4-66",
+    "label": "11",
+    "standardSocre": "0.748750"
+  },
+  {
+    "videoId": "动作11-4-65",
+    "label": "11",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作11-5-12",
+    "label": "11",
+    "standardSocre": "0.776250"
+  },
+  {
+    "videoId": "动作11-5-108",
+    "label": "11",
+    "standardSocre": "0.725000"
+  },
+  {
+    "videoId": "动作11-5-40",
+    "label": "11",
+    "standardSocre": "0.801250"
+  },
+  {
+    "videoId": "动作11-5-26",
+    "label": "11",
+    "standardSocre": "0.786250"
+  },
+  {
+    "videoId": "动作11-5-54",
+    "label": "11",
+    "standardSocre": "0.560000"
+  },
+  {
+    "videoId": "动作11-5-66",
+    "label": "11",
+    "standardSocre": "0.656250"
+  },
+  {
+    "videoId": "动作11-5-91",
+    "label": "11",
+    "standardSocre": "0.776250"
+  },
+  {
+    "videoId": "动作11-5-92",
+    "label": "11",
+    "standardSocre": "0.715000"
+  },
+  {
+    "videoId": "动作11-6-13",
+    "label": "11",
+    "standardSocre": "0.721250"
+  },
+  {
+    "videoId": "动作11-6-27",
+    "label": "11",
+    "standardSocre": "0.751250"
+  },
+  {
+    "videoId": "动作11-6-40",
+    "label": "11",
+    "standardSocre": "0.627500"
+  },
+  {
+    "videoId": "动作11-8-16",
+    "label": "11",
+    "standardSocre": "0.625000"
+  },
+  {
+    "videoId": "动作11-8-17",
+    "label": "11",
+    "standardSocre": "0.690000"
+  },
+  {
+    "videoId": "动作11-8-55",
+    "label": "11",
+    "standardSocre": "0.687500"
+  },
+  {
+    "videoId": "动作11-8-56",
+    "label": "11",
+    "standardSocre": "0.651250"
+  },
+  {
+    "videoId": "动作11-8-57",
+    "label": "11",
+    "standardSocre": "0.601250"
+  },
+  {
+    "videoId": "动作11-9-23",
+    "label": "11",
+    "standardSocre": "0.845000"
+  },
+  {
+    "videoId": "动作11-9-24",
+    "label": "11",
+    "standardSocre": "0.722500"
+  },
+  {
+    "videoId": "动作11-9-62",
+    "label": "11",
+    "standardSocre": "0.776250"
+  },
+  {
+    "videoId": "动作11-9-63",
+    "label": "11",
+    "standardSocre": "0.695000"
+  },
+  {
+    "videoId": "动作11-9-64",
+    "label": "11",
+    "standardSocre": "0.727500"
+  },
+  {
+    "videoId": "44-动作12",
+    "label": "12",
+    "standardSocre": "0.815714"
+  },
+  {
+    "videoId": "reference_12",
+    "label": "12",
+    "standardSocre": "0.855714"
+  },
+  {
+    "videoId": "动作12-1-21",
+    "label": "12",
+    "standardSocre": "0.801429"
+  },
+  {
+    "videoId": "动作12-1-9",
+    "label": "12",
+    "standardSocre": "0.745714"
+  },
+  {
+    "videoId": "动作12-10-15",
+    "label": "12",
+    "standardSocre": "0.582857"
+  },
+  {
+    "videoId": "动作12-10-29",
+    "label": "12",
+    "standardSocre": "0.833333"
+  },
+  {
+    "videoId": "动作12-10-43",
+    "label": "12",
+    "standardSocre": "0.845714"
+  },
+  {
+    "videoId": "动作12-10-56",
+    "label": "12",
+    "standardSocre": "0.680000"
+  },
+  {
+    "videoId": "动作12-11-25",
+    "label": "12",
+    "standardSocre": "0.795714"
+  },
+  {
+    "videoId": "动作12-11-26",
+    "label": "12",
+    "standardSocre": "0.735714"
+  },
+  {
+    "videoId": "动作12-11-63",
+    "label": "12",
+    "standardSocre": "0.765714"
+  },
+  {
+    "videoId": "动作12-11-64",
+    "label": "12",
+    "standardSocre": "0.754286"
+  },
+  {
+    "videoId": "动作12-11-65",
+    "label": "12",
+    "standardSocre": "0.804286"
+  },
+  {
+    "videoId": "动作12-12-37",
+    "label": "12",
+    "standardSocre": "0.758333"
+  },
+  {
+    "videoId": "动作12-12-38",
+    "label": "12",
+    "standardSocre": "0.870000"
+  },
+  {
+    "videoId": "动作12-12-45",
+    "label": "12",
+    "standardSocre": "0.881667"
+  },
+  {
+    "videoId": "动作12-12-66",
+    "label": "12",
+    "standardSocre": "0.808333"
+  },
+  {
+    "videoId": "动作12-12-67",
+    "label": "12",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作12-13-26",
+    "label": "12",
+    "standardSocre": "0.803333"
+  },
+  {
+    "videoId": "动作12-13-27",
+    "label": "12",
+    "standardSocre": "0.848333"
+  },
+  {
+    "videoId": "动作12-3-17",
+    "label": "12",
+    "standardSocre": "0.816667"
+  },
+  {
+    "videoId": "动作12-3-38",
+    "label": "12",
+    "standardSocre": "0.705000"
+  },
+  {
+    "videoId": "动作12-3-8",
+    "label": "12",
+    "standardSocre": "0.605000"
+  },
+  {
+    "videoId": "动作12-4-25",
+    "label": "12",
+    "standardSocre": "0.836667"
+  },
+  {
+    "videoId": "动作12-4-26",
+    "label": "12",
+    "standardSocre": "0.800000"
+  },
+  {
+    "videoId": "动作12-4-41",
+    "label": "12",
+    "standardSocre": "0.771667"
+  },
+  {
+    "videoId": "动作12-4-67",
+    "label": "12",
+    "standardSocre": "0.653333"
+  },
+  {
+    "videoId": "动作12-4-68",
+    "label": "12",
+    "standardSocre": "0.878333"
+  },
+  {
+    "videoId": "动作12-5-109",
+    "label": "12",
+    "standardSocre": "0.870000"
+  },
+  {
+    "videoId": "动作12-5-13",
+    "label": "12",
+    "standardSocre": "0.742857"
+  },
+  {
+    "videoId": "动作12-5-27",
+    "label": "12",
+    "standardSocre": "0.857143"
+  },
+  {
+    "videoId": "动作12-5-41",
+    "label": "12",
+    "standardSocre": "0.797143"
+  },
+  {
+    "videoId": "动作12-5-55",
+    "label": "12",
+    "standardSocre": "0.785714"
+  },
+  {
+    "videoId": "动作12-5-67",
+    "label": "12",
+    "standardSocre": "0.880000"
+  },
+  {
+    "videoId": "动作12-5-93",
+    "label": "12",
+    "standardSocre": "0.860000"
+  },
+  {
+    "videoId": "动作12-5-94",
+    "label": "12",
+    "standardSocre": "0.765714"
+  },
+  {
+    "videoId": "动作12-6-14",
+    "label": "12",
+    "standardSocre": "0.808333"
+  },
+  {
+    "videoId": "动作12-6-28",
+    "label": "12",
+    "standardSocre": "0.788333"
+  },
+  {
+    "videoId": "动作12-6-41",
+    "label": "12",
+    "standardSocre": "0.813333"
+  },
+  {
+    "videoId": "动作12-8-18",
+    "label": "12",
+    "standardSocre": "0.685000"
+  },
+  {
+    "videoId": "动作12-8-19",
+    "label": "12",
+    "standardSocre": "0.850000"
+  },
+  {
+    "videoId": "动作12-8-58",
+    "label": "12",
+    "standardSocre": "0.806667"
+  },
+  {
+    "videoId": "动作12-8-59",
+    "label": "12",
+    "standardSocre": "0.848333"
+  },
+  {
+    "videoId": "动作12-8-60",
+    "label": "12",
+    "standardSocre": "0.678333"
+  },
+  {
+    "videoId": "动作12-9-25",
+    "label": "12",
+    "standardSocre": "0.781667"
+  },
+  {
+    "videoId": "动作12-9-26",
+    "label": "12",
+    "standardSocre": "0.635000"
+  },
+  {
+    "videoId": "动作12-9-65",
+    "label": "12",
+    "standardSocre": "0.751667"
+  },
+  {
+    "videoId": "动作12-9-66",
+    "label": "12",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作12-9-67",
+    "label": "12",
+    "standardSocre": "0.810000"
+  },
+  {
+    "videoId": "reference_13",
+    "label": "13",
+    "standardSocre": "0.831250"
+  },
+  {
+    "videoId": "动作13-1-11",
+    "label": "13",
+    "standardSocre": "0.835000"
+  },
+  {
+    "videoId": "动作13-1-6",
+    "label": "13",
+    "standardSocre": "0.907500"
+  },
+  {
+    "videoId": "动作13-1-28",
+    "label": "13",
+    "standardSocre": "0.912500"
+  },
+  {
+    "videoId": "动作13-10-30",
+    "label": "13",
+    "standardSocre": "0.743750"
+  },
+  {
+    "videoId": "动作13-10-16",
+    "label": "13",
+    "standardSocre": "0.766250"
+  },
+  {
+    "videoId": "动作13-10-57",
+    "label": "13",
+    "standardSocre": "0.833750"
+  },
+  {
+    "videoId": "动作13-10-44",
+    "label": "13",
+    "standardSocre": "0.851250"
+  },
+  {
+    "videoId": "动作13-11-66",
+    "label": "13",
+    "standardSocre": "0.770000"
+  },
+  {
+    "videoId": "动作13-11-67",
+    "label": "13",
+    "standardSocre": "0.797500"
+  },
+  {
+    "videoId": "动作13-11-68",
+    "label": "13",
+    "standardSocre": "0.748750"
+  },
+  {
+    "videoId": "动作13-11-69",
+    "label": "13",
+    "standardSocre": "0.782500"
+  },
+  {
+    "videoId": "动作13-11-70",
+    "label": "13",
+    "standardSocre": "0.615714"
+  },
+  {
+    "videoId": "动作13-12-39",
+    "label": "13",
+    "standardSocre": "0.801250"
+  },
+  {
+    "videoId": "动作13-12-40",
+    "label": "13",
+    "standardSocre": "0.872500"
+  },
+  {
+    "videoId": "动作13-12-41",
+    "label": "13",
+    "standardSocre": "0.851250"
+  },
+  {
+    "videoId": "动作13-12-69",
+    "label": "13",
+    "standardSocre": "0.810000"
+  },
+  {
+    "videoId": "动作13-12-70",
+    "label": "13",
+    "standardSocre": "0.851250"
+  },
+  {
+    "videoId": "动作13-13-28",
+    "label": "13",
+    "standardSocre": "0.818750"
+  },
+  {
+    "videoId": "动作13-13-5",
+    "label": "13",
+    "standardSocre": "0.703750"
+  },
+  {
+    "videoId": "动作13-3-14",
+    "label": "13",
+    "standardSocre": "0.856250"
+  },
+  {
+    "videoId": "动作13-3-20",
+    "label": "13",
+    "standardSocre": "0.785000"
+  },
+  {
+    "videoId": "动作13-3-26",
+    "label": "13",
+    "standardSocre": "0.865000"
+  },
+  {
+    "videoId": "动作13-4-27",
+    "label": "13",
+    "standardSocre": "0.850000"
+  },
+  {
+    "videoId": "动作13-4-28",
+    "label": "13",
+    "standardSocre": "0.866250"
+  },
+  {
+    "videoId": "动作13-4-42",
+    "label": "13",
+    "standardSocre": "0.882500"
+  },
+  {
+    "videoId": "动作13-4-69",
+    "label": "13",
+    "standardSocre": "0.782500"
+  },
+  {
+    "videoId": "动作13-4-70",
+    "label": "13",
+    "standardSocre": "0.843750"
+  },
+  {
+    "videoId": "动作13-5-110",
+    "label": "13",
+    "standardSocre": "0.892500"
+  },
+  {
+    "videoId": "动作13-5-14",
+    "label": "13",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作13-5-28",
+    "label": "13",
+    "standardSocre": "0.878750"
+  },
+  {
+    "videoId": "动作13-5-42",
+    "label": "13",
+    "standardSocre": "0.858750"
+  },
+  {
+    "videoId": "动作13-5-56",
+    "label": "13",
+    "standardSocre": "0.805000"
+  },
+  {
+    "videoId": "动作13-5-68",
+    "label": "13",
+    "standardSocre": "0.878750"
+  },
+  {
+    "videoId": "动作13-5-95",
+    "label": "13",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作13-5-96",
+    "label": "13",
+    "standardSocre": "0.835000"
+  },
+  {
+    "videoId": "动作13-6-15",
+    "label": "13",
+    "standardSocre": "0.816250"
+  },
+  {
+    "videoId": "动作13-6-29",
+    "label": "13",
+    "standardSocre": "0.816250"
+  },
+  {
+    "videoId": "动作13-6-42",
+    "label": "13",
+    "standardSocre": "0.828750"
+  },
+  {
+    "videoId": "动作13-8-20",
+    "label": "13",
+    "standardSocre": "0.701250"
+  },
+  {
+    "videoId": "动作13-8-21",
+    "label": "13",
+    "standardSocre": "0.878750"
+  },
+  {
+    "videoId": "动作13-8-61",
+    "label": "13",
+    "standardSocre": "0.876250"
+  },
+  {
+    "videoId": "动作13-8-62",
+    "label": "13",
+    "standardSocre": "0.826250"
+  },
+  {
+    "videoId": "动作13-8-63",
+    "label": "13",
+    "standardSocre": "0.876250"
+  },
+  {
+    "videoId": "动作13-9-27",
+    "label": "13",
+    "standardSocre": "0.802500"
+  },
+  {
+    "videoId": "动作13-9-28",
+    "label": "13",
+    "standardSocre": "0.812500"
+  },
+  {
+    "videoId": "动作13-9-68",
+    "label": "13",
+    "standardSocre": "0.861250"
+  },
+  {
+    "videoId": "动作13-9-69",
+    "label": "13",
+    "standardSocre": "0.880000"
+  },
+  {
+    "videoId": "动作13-9-70",
+    "label": "13",
+    "standardSocre": "0.861250"
+  },
+  {
+    "videoId": "reference_2",
+    "label": "2",
+    "standardSocre": "0.852000"
+  },
+  {
+    "videoId": "动作2-1-1",
+    "label": "2",
+    "standardSocre": "0.772000"
+  },
+  {
+    "videoId": "动作2-1-10",
+    "label": "2",
+    "standardSocre": "0.744000"
+  },
+  {
+    "videoId": "动作2-1-40",
+    "label": "2",
+    "standardSocre": "0.752000"
+  },
+  {
+    "videoId": "动作2-10-19",
+    "label": "2",
+    "standardSocre": "0.756000"
+  },
+  {
+    "videoId": "动作2-10-33",
+    "label": "2",
+    "standardSocre": "0.746000"
+  },
+  {
+    "videoId": "动作2-10-47",
+    "label": "2",
+    "standardSocre": "0.688000"
+  },
+  {
+    "videoId": "动作2-10-5",
+    "label": "2",
+    "standardSocre": "0.664000"
+  },
+  {
+    "videoId": "动作2-11-33",
+    "label": "2",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作2-11-34",
+    "label": "2",
+    "standardSocre": "0.658000"
+  },
+  {
+    "videoId": "动作2-11-35",
+    "label": "2",
+    "standardSocre": "0.764000"
+  },
+  {
+    "videoId": "动作2-11-5",
+    "label": "2",
+    "standardSocre": "0.724000"
+  },
+  {
+    "videoId": "动作2-11-6",
+    "label": "2",
+    "standardSocre": "0.818000"
+  },
+  {
+    "videoId": "动作2-12-46",
+    "label": "2",
+    "standardSocre": "0.554000"
+  },
+  {
+    "videoId": "动作2-12-47",
+    "label": "2",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作2-12-7",
+    "label": "2",
+    "standardSocre": "0.848000"
+  },
+  {
+    "videoId": "动作2-12-8",
+    "label": "2",
+    "standardSocre": "0.846000"
+  },
+  {
+    "videoId": "动作2-12-9",
+    "label": "2",
+    "standardSocre": "0.830000"
+  },
+  {
+    "videoId": "动作2-13-6",
+    "label": "2",
+    "standardSocre": "0.752000"
+  },
+  {
+    "videoId": "动作2-13-7",
+    "label": "2",
+    "standardSocre": "0.736000"
+  },
+  {
+    "videoId": "动作2-3-18",
+    "label": "2",
+    "standardSocre": "0.834000"
+  },
+  {
+    "videoId": "动作2-3-36",
+    "label": "2",
+    "standardSocre": "0.495000"
+  },
+  {
+    "videoId": "动作2-3-42",
+    "label": "2",
+    "standardSocre": "0.718000"
+  },
+  {
+    "videoId": "动作2-4-31",
+    "label": "2",
+    "standardSocre": "0.846000"
+  },
+  {
+    "videoId": "动作2-4-47",
+    "label": "2",
+    "standardSocre": "0.654000"
+  },
+  {
+    "videoId": "动作2-4-48",
+    "label": "2",
+    "standardSocre": "0.830000"
+  },
+  {
+    "videoId": "动作2-4-5",
+    "label": "2",
+    "standardSocre": "0.604000"
+  },
+  {
+    "videoId": "动作2-4-6",
+    "label": "2",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作2-5-17",
+    "label": "2",
+    "standardSocre": "0.818000"
+  },
+  {
+    "videoId": "动作2-5-3",
+    "label": "2",
+    "standardSocre": "0.608000"
+  },
+  {
+    "videoId": "动作2-5-31",
+    "label": "2",
+    "standardSocre": "0.724000"
+  },
+  {
+    "videoId": "动作2-5-45",
+    "label": "2",
+    "standardSocre": "0.598000"
+  },
+  {
+    "videoId": "动作2-5-57",
+    "label": "2",
+    "standardSocre": "0.766000"
+  },
+  {
+    "videoId": "动作2-5-73",
+    "label": "2",
+    "standardSocre": "0.640000"
+  },
+  {
+    "videoId": "动作2-5-74",
+    "label": "2",
+    "standardSocre": "0.686000"
+  },
+  {
+    "videoId": "动作2-5-99",
+    "label": "2",
+    "standardSocre": "0.756000"
+  },
+  {
+    "videoId": "动作2-6-18",
+    "label": "2",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作2-6-4",
+    "label": "2",
+    "standardSocre": "0.796000"
+  },
+  {
+    "videoId": "动作2-6-32",
+    "label": "2",
+    "standardSocre": "0.670000"
+  },
+  {
+    "videoId": "动作2-8-28",
+    "label": "2",
+    "standardSocre": "0.658000"
+  },
+  {
+    "videoId": "动作2-8-29",
+    "label": "2",
+    "standardSocre": "0.722000"
+  },
+  {
+    "videoId": "动作2-8-30",
+    "label": "2",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作2-8-68",
+    "label": "2",
+    "standardSocre": "0.664000"
+  },
+  {
+    "videoId": "动作2-8-69",
+    "label": "2",
+    "standardSocre": "0.634000"
+  },
+  {
+    "videoId": "动作2-9-35",
+    "label": "2",
+    "standardSocre": "0.726000"
+  },
+  {
+    "videoId": "动作2-9-36",
+    "label": "2",
+    "standardSocre": "0.726000"
+  },
+  {
+    "videoId": "动作2-9-37",
+    "label": "2",
+    "standardSocre": "0.598000"
+  },
+  {
+    "videoId": "动作2-9-5",
+    "label": "2",
+    "standardSocre": "0.540000"
+  },
+  {
+    "videoId": "动作2-9-6",
+    "label": "2",
+    "standardSocre": "0.622000"
+  },
+  {
+    "videoId": "reference_3",
+    "label": "3",
+    "standardSocre": "0.833333"
+  },
+  {
+    "videoId": "动作3-1-33",
+    "label": "3",
+    "standardSocre": "0.871667"
+  },
+  {
+    "videoId": "动作3-1-35",
+    "label": "3",
+    "standardSocre": "0.838333"
+  },
+  {
+    "videoId": "动作3-1-39",
+    "label": "3",
+    "standardSocre": "0.763333"
+  },
+  {
+    "videoId": "动作3-10-20",
+    "label": "3",
+    "standardSocre": "0.790000"
+  },
+  {
+    "videoId": "动作3-10-34",
+    "label": "3",
+    "standardSocre": "0.778000"
+  },
+  {
+    "videoId": "动作3-10-48",
+    "label": "3",
+    "standardSocre": "0.702000"
+  },
+  {
+    "videoId": "动作3-10-6",
+    "label": "3",
+    "standardSocre": "0.671667"
+  },
+  {
+    "videoId": "动作3-11-36",
+    "label": "3",
+    "standardSocre": "0.785000"
+  },
+  {
+    "videoId": "动作3-11-37",
+    "label": "3",
+    "standardSocre": "0.702000"
+  },
+  {
+    "videoId": "动作3-11-38",
+    "label": "3",
+    "standardSocre": "0.783333"
+  },
+  {
+    "videoId": "动作3-11-7",
+    "label": "3",
+    "standardSocre": "0.726667"
+  },
+  {
+    "videoId": "动作3-11-8",
+    "label": "3",
+    "standardSocre": "0.785000"
+  },
+  {
+    "videoId": "动作3-12-10",
+    "label": "3",
+    "standardSocre": "0.815000"
+  },
+  {
+    "videoId": "动作3-12-11",
+    "label": "3",
+    "standardSocre": "0.766667"
+  },
+  {
+    "videoId": "动作3-12-12",
+    "label": "3",
+    "standardSocre": "0.778333"
+  },
+  {
+    "videoId": "动作3-12-48",
+    "label": "3",
+    "standardSocre": "0.558333"
+  },
+  {
+    "videoId": "动作3-12-49",
+    "label": "3",
+    "standardSocre": "0.726667"
+  },
+  {
+    "videoId": "动作3-13-8",
+    "label": "3",
+    "standardSocre": "0.702000"
+  },
+  {
+    "videoId": "动作3-13-9",
+    "label": "3",
+    "standardSocre": "0.820000"
+  },
+  {
+    "videoId": "动作3-3-12",
+    "label": "3",
+    "standardSocre": "0.730000"
+  },
+  {
+    "videoId": "动作3-3-33",
+    "label": "3",
+    "standardSocre": "0.846000"
+  },
+  {
+    "videoId": "动作3-3-9",
+    "label": "3",
+    "standardSocre": "0.798000"
+  },
+  {
+    "videoId": "动作3-4-32",
+    "label": "3",
+    "standardSocre": "0.856000"
+  },
+  {
+    "videoId": "动作3-4-49",
+    "label": "3",
+    "standardSocre": "0.726000"
+  },
+  {
+    "videoId": "动作3-4-50",
+    "label": "3",
+    "standardSocre": "0.788000"
+  },
+  {
+    "videoId": "动作3-4-7",
+    "label": "3",
+    "standardSocre": "0.620000"
+  },
+  {
+    "videoId": "动作3-4-8",
+    "label": "3",
+    "standardSocre": "0.800000"
+  },
+  {
+    "videoId": "动作3-5-100",
+    "label": "3",
+    "standardSocre": "0.785000"
+  },
+  {
+    "videoId": "动作3-5-18",
+    "label": "3",
+    "standardSocre": "0.810000"
+  },
+  {
+    "videoId": "动作3-5-32",
+    "label": "3",
+    "standardSocre": "0.768333"
+  },
+  {
+    "videoId": "动作3-5-4",
+    "label": "3",
+    "standardSocre": "0.688333"
+  },
+  {
+    "videoId": "动作3-5-46",
+    "label": "3",
+    "standardSocre": "0.666667"
+  },
+  {
+    "videoId": "动作3-5-58",
+    "label": "3",
+    "standardSocre": "0.735000"
+  },
+  {
+    "videoId": "动作3-5-75",
+    "label": "3",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作3-5-76",
+    "label": "3",
+    "standardSocre": "0.736000"
+  },
+  {
+    "videoId": "动作3-6-19",
+    "label": "3",
+    "standardSocre": "0.812000"
+  },
+  {
+    "videoId": "动作3-6-33",
+    "label": "3",
+    "standardSocre": "0.756000"
+  },
+  {
+    "videoId": "动作3-6-5",
+    "label": "3",
+    "standardSocre": "0.740000"
+  },
+  {
+    "videoId": "动作3-8-1",
+    "label": "3",
+    "standardSocre": "0.706000"
+  },
+  {
+    "videoId": "动作3-8-31",
+    "label": "3",
+    "standardSocre": "0.538000"
+  },
+  {
+    "videoId": "动作3-8-32",
+    "label": "3",
+    "standardSocre": "0.678000"
+  },
+  {
+    "videoId": "动作3-8-33",
+    "label": "3",
+    "standardSocre": "0.768000"
+  },
+  {
+    "videoId": "动作3-8-70",
+    "label": "3",
+    "standardSocre": "0.710000"
+  },
+  {
+    "videoId": "动作3-9-38",
+    "label": "3",
+    "standardSocre": "0.748000"
+  },
+  {
+    "videoId": "动作3-9-39",
+    "label": "3",
+    "standardSocre": "0.802000"
+  },
+  {
+    "videoId": "动作3-9-40",
+    "label": "3",
+    "standardSocre": "0.734000"
+  },
+  {
+    "videoId": "动作3-9-7",
+    "label": "3",
+    "standardSocre": "0.734000"
+  },
+  {
+    "videoId": "动作3-9-8",
+    "label": "3",
+    "standardSocre": "0.734000"
+  },
+  {
+    "videoId": "reference_4",
+    "label": "4",
+    "standardSocre": "0.822500"
+  },
+  {
+    "videoId": "动作4-1-22",
+    "label": "4",
+    "standardSocre": "0.826250"
+  },
+  {
+    "videoId": "动作4-1-31",
+    "label": "4",
+    "standardSocre": "0.772500"
+  },
+  {
+    "videoId": "动作4-1-37",
+    "label": "4",
+    "standardSocre": "0.778750"
+  },
+  {
+    "videoId": "动作4-10-21",
+    "label": "4",
+    "standardSocre": "0.811250"
+  },
+  {
+    "videoId": "动作4-10-35",
+    "label": "4",
+    "standardSocre": "0.673750"
+  },
+  {
+    "videoId": "动作4-10-49",
+    "label": "4",
+    "standardSocre": "0.725000"
+  },
+  {
+    "videoId": "动作4-10-7",
+    "label": "4",
+    "standardSocre": "0.605000"
+  },
+  {
+    "videoId": "动作4-11-10",
+    "label": "4",
+    "standardSocre": "0.722500"
+  },
+  {
+    "videoId": "动作4-11-39",
+    "label": "4",
+    "standardSocre": "0.640000"
+  },
+  {
+    "videoId": "动作4-11-40",
+    "label": "4",
+    "standardSocre": "0.633750"
+  },
+  {
+    "videoId": "动作4-11-41",
+    "label": "4",
+    "standardSocre": "0.550000"
+  },
+  {
+    "videoId": "动作4-11-9",
+    "label": "4",
+    "standardSocre": "0.567500"
+  },
+  {
+    "videoId": "动作4-12-13",
+    "label": "4",
+    "standardSocre": "0.401250"
+  },
+  {
+    "videoId": "动作4-12-14",
+    "label": "4",
+    "standardSocre": "0.785000"
+  },
+  {
+    "videoId": "动作4-12-15",
+    "label": "4",
+    "standardSocre": "0.781250"
+  },
+  {
+    "videoId": "动作4-12-50",
+    "label": "4",
+    "standardSocre": "0.650000"
+  },
+  {
+    "videoId": "动作4-12-51",
+    "label": "4",
+    "standardSocre": "0.826250"
+  },
+  {
+    "videoId": "动作4-13-10",
+    "label": "4",
+    "standardSocre": "0.711250"
+  },
+  {
+    "videoId": "动作4-13-11",
+    "label": "4",
+    "standardSocre": "0.876250"
+  },
+  {
+    "videoId": "动作4-3-10",
+    "label": "4",
+    "standardSocre": "0.673750"
+  },
+  {
+    "videoId": "动作4-3-27",
+    "label": "4",
+    "standardSocre": "0.620000"
+  },
+  {
+    "videoId": "动作4-3-35",
+    "label": "4",
+    "standardSocre": "0.815000"
+  },
+  {
+    "videoId": "动作4-4-10",
+    "label": "4",
+    "standardSocre": "0.702500"
+  },
+  {
+    "videoId": "动作4-4-33",
+    "label": "4",
+    "standardSocre": "0.696250"
+  },
+  {
+    "videoId": "动作4-4-51",
+    "label": "4",
+    "standardSocre": "0.837500"
+  },
+  {
+    "videoId": "动作4-4-52",
+    "label": "4",
+    "standardSocre": "0.792500"
+  },
+  {
+    "videoId": "动作4-4-9",
+    "label": "4",
+    "standardSocre": "0.598750"
+  },
+  {
+    "videoId": "动作4-5-101",
+    "label": "4",
+    "standardSocre": "0.725000"
+  },
+  {
+    "videoId": "动作4-5-19",
+    "label": "4",
+    "standardSocre": "0.835000"
+  },
+  {
+    "videoId": "动作4-5-33",
+    "label": "4",
+    "standardSocre": "0.782500"
+  },
+  {
+    "videoId": "动作4-5-47",
+    "label": "4",
+    "standardSocre": "0.723750"
+  },
+  {
+    "videoId": "动作4-5-5",
+    "label": "4",
+    "standardSocre": "0.668750"
+  },
+  {
+    "videoId": "动作4-5-59",
+    "label": "4",
+    "standardSocre": "0.717500"
+  },
+  {
+    "videoId": "动作4-5-77",
+    "label": "4",
+    "standardSocre": "0.722500"
+  },
+  {
+    "videoId": "动作4-5-78",
+    "label": "4",
+    "standardSocre": "0.652500"
+  },
+  {
+    "videoId": "动作4-6-20",
+    "label": "4",
+    "standardSocre": "0.793750"
+  },
+  {
+    "videoId": "动作4-6-43",
+    "label": "4",
+    "standardSocre": "0.705000"
+  },
+  {
+    "videoId": "动作4-6-6",
+    "label": "4",
+    "standardSocre": "0.711250"
+  },
+  {
+    "videoId": "动作4-8-2",
+    "label": "4",
+    "standardSocre": "0.615000"
+  },
+  {
+    "videoId": "动作4-8-3",
+    "label": "4",
+    "standardSocre": "0.746250"
+  },
+  {
+    "videoId": "动作4-8-34",
+    "label": "4",
+    "standardSocre": "0.657500"
+  },
+  {
+    "videoId": "动作4-8-35",
+    "label": "4",
+    "standardSocre": "0.813750"
+  },
+  {
+    "videoId": "动作4-8-36",
+    "label": "4",
+    "standardSocre": "0.762500"
+  },
+  {
+    "videoId": "动作4-9-10",
+    "label": "4",
+    "standardSocre": "0.685000"
+  },
+  {
+    "videoId": "动作4-9-41",
+    "label": "4",
+    "standardSocre": "0.795000"
+  },
+  {
+    "videoId": "动作4-9-42",
+    "label": "4",
+    "standardSocre": "0.792500"
+  },
+  {
+    "videoId": "动作4-9-43",
+    "label": "4",
+    "standardSocre": "0.751250"
+  },
+  {
+    "videoId": "动作4-9-9",
+    "label": "4",
+    "standardSocre": "0.632500"
+  },
+  {
+    "videoId": "reference_5",
+    "label": "5",
+    "standardSocre": "0.847143"
+  },
+  {
+    "videoId": "动作5-1-18",
+    "label": "5",
+    "standardSocre": "0.850000"
+  },
+  {
+    "videoId": "动作5-1-27",
+    "label": "5",
+    "standardSocre": "0.803750"
+  },
+  {
+    "videoId": "动作5-1-30",
+    "label": "5",
+    "standardSocre": "0.776250"
+  },
+  {
+    "videoId": "动作5-10-22",
+    "label": "5",
+    "standardSocre": "0.572857"
+  },
+  {
+    "videoId": "动作5-10-36",
+    "label": "5",
+    "standardSocre": "0.777143"
+  },
+  {
+    "videoId": "动作5-10-50",
+    "label": "5",
+    "standardSocre": "0.766250"
+  },
+  {
+    "videoId": "动作5-10-8",
+    "label": "5",
+    "standardSocre": "0.711429"
+  },
+  {
+    "videoId": "动作5-11-11",
+    "label": "5",
+    "standardSocre": "0.723750"
+  },
+  {
+    "videoId": "动作5-11-12",
+    "label": "5",
+    "standardSocre": "0.854286"
+  },
+  {
+    "videoId": "动作5-11-42",
+    "label": "5",
+    "standardSocre": "0.775000"
+  },
+  {
+    "videoId": "动作5-11-43",
+    "label": "5",
+    "standardSocre": "0.741429"
+  },
+  {
+    "videoId": "动作5-11-44",
+    "label": "5",
+    "standardSocre": "0.703750"
+  },
+  {
+    "videoId": "动作5-12-16",
+    "label": "5",
+    "standardSocre": "0.718750"
+  },
+  {
+    "videoId": "动作5-12-17",
+    "label": "5",
+    "standardSocre": "0.827500"
+  },
+  {
+    "videoId": "动作5-12-18",
+    "label": "5",
+    "standardSocre": "0.824286"
+  },
+  {
+    "videoId": "动作5-12-52",
+    "label": "5",
+    "standardSocre": "0.715000"
+  },
+  {
+    "videoId": "动作5-12-53",
+    "label": "5",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作5-13-12",
+    "label": "5",
+    "standardSocre": "0.788750"
+  },
+  {
+    "videoId": "动作5-13-13",
+    "label": "5",
+    "standardSocre": "0.805714"
+  },
+  {
+    "videoId": "动作5-3-21",
+    "label": "5",
+    "standardSocre": "0.685714"
+  },
+  {
+    "videoId": "动作5-3-22",
+    "label": "5",
+    "standardSocre": "0.805714"
+  },
+  {
+    "videoId": "动作5-3-29",
+    "label": "5",
+    "standardSocre": "0.825714"
+  },
+  {
+    "videoId": "动作5-4-11",
+    "label": "5",
+    "standardSocre": "0.804286"
+  },
+  {
+    "videoId": "动作5-4-12",
+    "label": "5",
+    "standardSocre": "0.820000"
+  },
+  {
+    "videoId": "动作5-4-34",
+    "label": "5",
+    "standardSocre": "0.815714"
+  },
+  {
+    "videoId": "动作5-4-53",
+    "label": "5",
+    "standardSocre": "0.700000"
+  },
+  {
+    "videoId": "动作5-4-54",
+    "label": "5",
+    "standardSocre": "0.791429"
+  },
+  {
+    "videoId": "动作5-5-20",
+    "label": "5",
+    "standardSocre": "0.718750"
+  },
+  {
+    "videoId": "动作5-5-102",
+    "label": "5",
+    "standardSocre": "0.782500"
+  },
+  {
+    "videoId": "动作5-5-34",
+    "label": "5",
+    "standardSocre": "0.806250"
+  },
+  {
+    "videoId": "动作5-5-48",
+    "label": "5",
+    "standardSocre": "0.663750"
+  },
+  {
+    "videoId": "动作5-5-60",
+    "label": "5",
+    "standardSocre": "0.725714"
+  },
+  {
+    "videoId": "动作5-5-6",
+    "label": "5",
+    "standardSocre": "0.862500"
+  },
+  {
+    "videoId": "动作5-5-79",
+    "label": "5",
+    "standardSocre": "0.613750"
+  },
+  {
+    "videoId": "动作5-5-80",
+    "label": "5",
+    "standardSocre": "0.783750"
+  },
+  {
+    "videoId": "动作5-6-21",
+    "label": "5",
+    "standardSocre": "0.801429"
+  },
+  {
+    "videoId": "动作5-6-34",
+    "label": "5",
+    "standardSocre": "0.732857"
+  },
+  {
+    "videoId": "动作5-6-7",
+    "label": "5",
+    "standardSocre": "0.747143"
+  },
+  {
+    "videoId": "动作5-8-37",
+    "label": "5",
+    "standardSocre": "0.724286"
+  },
+  {
+    "videoId": "动作5-8-38",
+    "label": "5",
+    "standardSocre": "0.711429"
+  },
+  {
+    "videoId": "动作5-8-39",
+    "label": "5",
+    "standardSocre": "0.688571"
+  },
+  {
+    "videoId": "动作5-8-4",
+    "label": "5",
+    "standardSocre": "0.847143"
+  },
+  {
+    "videoId": "动作5-8-5",
+    "label": "5",
+    "standardSocre": "0.704286"
+  },
+  {
+    "videoId": "动作5-9-11",
+    "label": "5",
+    "standardSocre": "0.791429"
+  },
+  {
+    "videoId": "动作5-9-12",
+    "label": "5",
+    "standardSocre": "0.678750"
+  },
+  {
+    "videoId": "动作5-9-44",
+    "label": "5",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作5-9-45",
+    "label": "5",
+    "standardSocre": "0.830000"
+  },
+  {
+    "videoId": "reference_6",
+    "label": "6",
+    "standardSocre": "0.714286"
+  },
+  {
+    "videoId": "动作5-9-46",
+    "label": "5",
+    "standardSocre": "0.752857"
+  },
+  {
+    "videoId": "动作6-1-16",
+    "label": "6",
+    "standardSocre": "0.454286"
+  },
+  {
+    "videoId": "动作6-1-3",
+    "label": "6",
+    "standardSocre": "0.696667"
+  },
+  {
+    "videoId": "动作6-1-32",
+    "label": "6",
+    "standardSocre": "0.635714"
+  },
+  {
+    "videoId": "动作6-10-23",
+    "label": "6",
+    "standardSocre": "0.622857"
+  },
+  {
+    "videoId": "动作6-10-37",
+    "label": "6",
+    "standardSocre": "0.634286"
+  },
+  {
+    "videoId": "动作6-10-50",
+    "label": "6",
+    "standardSocre": "0.660000"
+  },
+  {
+    "videoId": "动作6-10-9",
+    "label": "6",
+    "standardSocre": "0.614286"
+  },
+  {
+    "videoId": "动作6-11-13",
+    "label": "6",
+    "standardSocre": "0.500000"
+  },
+  {
+    "videoId": "动作6-11-14",
+    "label": "6",
+    "standardSocre": "0.650000"
+  },
+  {
+    "videoId": "动作6-11-45",
+    "label": "6",
+    "standardSocre": "0.544286"
+  },
+  {
+    "videoId": "动作6-11-46",
+    "label": "6",
+    "standardSocre": "0.564286"
+  },
+  {
+    "videoId": "动作6-11-47",
+    "label": "6",
+    "standardSocre": "0.681429"
+  },
+  {
+    "videoId": "动作6-12-19",
+    "label": "6",
+    "standardSocre": "0.642857"
+  },
+  {
+    "videoId": "动作6-12-20",
+    "label": "6",
+    "standardSocre": "0.803333"
+  },
+  {
+    "videoId": "动作6-12-21",
+    "label": "6",
+    "standardSocre": "0.771429"
+  },
+  {
+    "videoId": "动作6-12-54",
+    "label": "6",
+    "standardSocre": "0.632857"
+  },
+  {
+    "videoId": "动作6-12-55",
+    "label": "6",
+    "standardSocre": "0.733333"
+  },
+  {
+    "videoId": "动作6-13-14",
+    "label": "6",
+    "standardSocre": "0.680000"
+  },
+  {
+    "videoId": "动作6-13-15",
+    "label": "6",
+    "standardSocre": "0.783333"
+  },
+  {
+    "videoId": "动作6-3-13",
+    "label": "6",
+    "standardSocre": "0.583333"
+  },
+  {
+    "videoId": "动作6-3-20",
+    "label": "6",
+    "standardSocre": "0.738333"
+  },
+  {
+    "videoId": "动作6-3-28",
+    "label": "6",
+    "standardSocre": "0.691667"
+  },
+  {
+    "videoId": "动作6-4-13",
+    "label": "6",
+    "standardSocre": "0.563333"
+  },
+  {
+    "videoId": "动作6-4-14",
+    "label": "6",
+    "standardSocre": "0.798333"
+  },
+  {
+    "videoId": "动作6-4-35",
+    "label": "6",
+    "standardSocre": "0.818333"
+  },
+  {
+    "videoId": "动作6-4-55",
+    "label": "6",
+    "standardSocre": "0.641667"
+  },
+  {
+    "videoId": "动作6-4-56",
+    "label": "6",
+    "standardSocre": "0.835000"
+  },
+  {
+    "videoId": "动作6-5-103",
+    "label": "6",
+    "standardSocre": "0.598571"
+  },
+  {
+    "videoId": "动作6-5-21",
+    "label": "6",
+    "standardSocre": "0.768571"
+  },
+  {
+    "videoId": "动作6-5-35",
+    "label": "6",
+    "standardSocre": "0.811429"
+  },
+  {
+    "videoId": "动作6-5-49",
+    "label": "6",
+    "standardSocre": "0.620000"
+  },
+  {
+    "videoId": "动作6-5-61",
+    "label": "6",
+    "standardSocre": "0.580000"
+  },
+  {
+    "videoId": "动作6-5-7",
+    "label": "6",
+    "standardSocre": "0.527143"
+  },
+  {
+    "videoId": "动作6-5-81",
+    "label": "6",
+    "standardSocre": "0.480000"
+  },
+  {
+    "videoId": "动作6-5-82",
+    "label": "6",
+    "standardSocre": "0.641429"
+  },
+  {
+    "videoId": "动作6-6-22",
+    "label": "6",
+    "standardSocre": "0.686667"
+  },
+  {
+    "videoId": "动作6-6-8",
+    "label": "6",
+    "standardSocre": "0.528333"
+  },
+  {
+    "videoId": "动作6-6-35",
+    "label": "6",
+    "standardSocre": "0.568333"
+  },
+  {
+    "videoId": "动作6-8-41",
+    "label": "6",
+    "standardSocre": "0.588333"
+  },
+  {
+    "videoId": "动作6-8-40",
+    "label": "6",
+    "standardSocre": "0.705000"
+  },
+  {
+    "videoId": "动作6-8-42",
+    "label": "6",
+    "standardSocre": "0.650000"
+  },
+  {
+    "videoId": "动作6-8-6",
+    "label": "6",
+    "standardSocre": "0.375000"
+  },
+  {
+    "videoId": "动作6-8-7",
+    "label": "6",
+    "standardSocre": "0.503333"
+  },
+  {
+    "videoId": "动作6-9-13",
+    "label": "6",
+    "standardSocre": "0.610000"
+  },
+  {
+    "videoId": "动作6-9-16",
+    "label": "6",
+    "standardSocre": "0.831667"
+  },
+  {
+    "videoId": "动作6-9-47",
+    "label": "6",
+    "standardSocre": "0.790000"
+  },
+  {
+    "videoId": "动作6-9-48",
+    "label": "6",
+    "standardSocre": "0.488333"
+  },
+  {
+    "videoId": "动作6-9-49",
+    "label": "6",
+    "standardSocre": "0.518333"
+  },
+  {
+    "videoId": "42-动作7",
+    "label": "7",
+    "standardSocre": "0.760000"
+  },
+  {
+    "videoId": "reference_7",
+    "label": "7",
+    "standardSocre": "0.902500"
+  },
+  {
+    "videoId": "动作7-1-38",
+    "label": "7",
+    "standardSocre": "0.910000"
+  },
+  {
+    "videoId": "动作7-1-7",
+    "label": "7",
+    "standardSocre": "0.915714"
+  },
+  {
+    "videoId": "动作7-10-10",
+    "label": "7",
+    "standardSocre": "0.351250"
+  },
+  {
+    "videoId": "动作7-10-24",
+    "label": "7",
+    "standardSocre": "0.718750"
+  },
+  {
+    "videoId": "动作7-10-38",
+    "label": "7",
+    "standardSocre": "0.838750"
+  },
+  {
+    "videoId": "动作7-10-51",
+    "label": "7",
+    "standardSocre": "0.695714"
+  },
+  {
+    "videoId": "动作7-11-15",
+    "label": "7",
+    "standardSocre": "0.772500"
+  },
+  {
+    "videoId": "动作7-11-16",
+    "label": "7",
+    "standardSocre": "0.746250"
+  },
+  {
+    "videoId": "动作7-11-48",
+    "label": "7",
+    "standardSocre": "0.738750"
+  },
+  {
+    "videoId": "动作7-11-49",
+    "label": "7",
+    "standardSocre": "0.712500"
+  },
+  {
+    "videoId": "动作7-11-50",
+    "label": "7",
+    "standardSocre": "0.721250"
+  },
+  {
+    "videoId": "动作7-12-22",
+    "label": "7",
+    "standardSocre": "0.850000"
+  },
+  {
+    "videoId": "动作7-12-23",
+    "label": "7",
+    "standardSocre": "0.871250"
+  },
+  {
+    "videoId": "动作7-12-24",
+    "label": "7",
+    "standardSocre": "0.885714"
+  },
+  {
+    "videoId": "动作7-12-56",
+    "label": "7",
+    "standardSocre": "0.757143"
+  },
+  {
+    "videoId": "动作7-12-57",
+    "label": "7",
+    "standardSocre": "0.877143"
+  },
+  {
+    "videoId": "动作7-13-16",
+    "label": "7",
+    "standardSocre": "0.703750"
+  },
+  {
+    "videoId": "动作7-13-17",
+    "label": "7",
+    "standardSocre": "0.733750"
+  },
+  {
+    "videoId": "动作7-3-1",
+    "label": "7",
+    "standardSocre": "0.908571"
+  },
+  {
+    "videoId": "动作7-3-2",
+    "label": "7",
+    "standardSocre": "0.760000"
+  },
+  {
+    "videoId": "动作7-3-11",
+    "label": "7",
+    "standardSocre": "0.898571"
+  },
+  {
+    "videoId": "动作7-4-16",
+    "label": "7",
+    "standardSocre": "0.831429"
+  },
+  {
+    "videoId": "动作7-4-15",
+    "label": "7",
+    "standardSocre": "0.828571"
+  },
+  {
+    "videoId": "动作7-4-36",
+    "label": "7",
+    "standardSocre": "0.775714"
+  },
+  {
+    "videoId": "动作7-4-57",
+    "label": "7",
+    "standardSocre": "0.670000"
+  },
+  {
+    "videoId": "动作7-4-58",
+    "label": "7",
+    "standardSocre": "0.854286"
+  },
+  {
+    "videoId": "动作7-5-104",
+    "label": "7",
+    "standardSocre": "0.915000"
+  },
+  {
+    "videoId": "动作7-5-22",
+    "label": "7",
+    "standardSocre": "0.813750"
+  },
+  {
+    "videoId": "动作7-5-36",
+    "label": "7",
+    "standardSocre": "0.901250"
+  },
+  {
+    "videoId": "动作7-5-62",
+    "label": "7",
+    "standardSocre": "0.908571"
+  },
+  {
+    "videoId": "动作7-5-50",
+    "label": "7",
+    "standardSocre": "0.661250"
+  },
+  {
+    "videoId": "动作7-5-83",
+    "label": "7",
+    "standardSocre": "0.697500"
+  },
+  {
+    "videoId": "动作7-5-8",
+    "label": "7",
+    "standardSocre": "0.728750"
+  },
+  {
+    "videoId": "动作7-6-23",
+    "label": "7",
+    "standardSocre": "0.780000"
+  },
+  {
+    "videoId": "动作7-5-84",
+    "label": "7",
+    "standardSocre": "0.705000"
+  },
+  {
+    "videoId": "动作7-6-9",
+    "label": "7",
+    "standardSocre": "0.902500"
+  },
+  {
+    "videoId": "动作7-6-36",
+    "label": "7",
+    "standardSocre": "0.640000"
+  },
+  {
+    "videoId": "动作7-8-43",
+    "label": "7",
+    "standardSocre": "0.871429"
+  },
+  {
+    "videoId": "动作7-8-44",
+    "label": "7",
+    "standardSocre": "0.670000"
+  },
+  {
+    "videoId": "动作7-8-45",
+    "label": "7",
+    "standardSocre": "0.877143"
+  },
+  {
+    "videoId": "动作7-8-8",
+    "label": "7",
+    "standardSocre": "0.740000"
+  },
+  {
+    "videoId": "动作7-8-9",
+    "label": "7",
+    "standardSocre": "0.860000"
+  },
+  {
+    "videoId": "动作7-9-15",
+    "label": "7",
+    "standardSocre": "0.622857"
+  },
+  {
+    "videoId": "动作7-9-16",
+    "label": "7",
+    "standardSocre": "0.937143"
+  },
+  {
+    "videoId": "动作7-9-50",
+    "label": "7",
+    "standardSocre": "0.845714"
+  },
+  {
+    "videoId": "动作7-9-51",
+    "label": "7",
+    "standardSocre": "0.790000"
+  },
+  {
+    "videoId": "动作7-9-52",
+    "label": "7",
+    "standardSocre": "0.795714"
+  },
+  {
+    "videoId": "reference_8",
+    "label": "8",
+    "standardSocre": "0.758889"
+  },
+  {
+    "videoId": "动作8-1-23",
+    "label": "8",
+    "standardSocre": "0.818889"
+  },
+  {
+    "videoId": "动作8-1-34",
+    "label": "8",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作8-1-4",
+    "label": "8",
+    "standardSocre": "0.636667"
+  },
+  {
+    "videoId": "动作8-10-11",
+    "label": "8",
+    "standardSocre": "0.632222"
+  },
+  {
+    "videoId": "动作8-10-25",
+    "label": "8",
+    "standardSocre": "0.732222"
+  },
+  {
+    "videoId": "动作8-10-39",
+    "label": "8",
+    "standardSocre": "0.677500"
+  },
+  {
+    "videoId": "动作8-10-52",
+    "label": "8",
+    "standardSocre": "0.660000"
+  },
+  {
+    "videoId": "动作8-11-17",
+    "label": "8",
+    "standardSocre": "0.695556"
+  },
+  {
+    "videoId": "动作8-11-18",
+    "label": "8",
+    "standardSocre": "0.745556"
+  },
+  {
+    "videoId": "动作8-11-51",
+    "label": "8",
+    "standardSocre": "0.716667"
+  },
+  {
+    "videoId": "动作8-11-52",
+    "label": "8",
+    "standardSocre": "0.680000"
+  },
+  {
+    "videoId": "动作8-11-53",
+    "label": "8",
+    "standardSocre": "0.675556"
+  },
+  {
+    "videoId": "动作8-12-25",
+    "label": "8",
+    "standardSocre": "0.554444"
+  },
+  {
+    "videoId": "动作8-12-26",
+    "label": "8",
+    "standardSocre": "0.796667"
+  },
+  {
+    "videoId": "动作8-12-27",
+    "label": "8",
+    "standardSocre": "0.743333"
+  },
+  {
+    "videoId": "动作8-12-58",
+    "label": "8",
+    "standardSocre": "0.763333"
+  },
+  {
+    "videoId": "动作8-12-59",
+    "label": "8",
+    "standardSocre": "0.688889"
+  },
+  {
+    "videoId": "动作8-13-18",
+    "label": "8",
+    "standardSocre": "0.740000"
+  },
+  {
+    "videoId": "动作8-13-19",
+    "label": "8",
+    "standardSocre": "0.765556"
+  },
+  {
+    "videoId": "动作8-3-19",
+    "label": "8",
+    "standardSocre": "0.620000"
+  },
+  {
+    "videoId": "动作8-3-34",
+    "label": "8",
+    "standardSocre": "0.684444"
+  },
+  {
+    "videoId": "动作8-3-6",
+    "label": "8",
+    "standardSocre": "0.658889"
+  },
+  {
+    "videoId": "动作8-4-17",
+    "label": "8",
+    "standardSocre": "0.718750"
+  },
+  {
+    "videoId": "动作8-4-18",
+    "label": "8",
+    "standardSocre": "0.846250"
+  },
+  {
+    "videoId": "动作8-4-37",
+    "label": "8",
+    "standardSocre": "0.733750"
+  },
+  {
+    "videoId": "动作8-4-59",
+    "label": "8",
+    "standardSocre": "0.655556"
+  },
+  {
+    "videoId": "动作8-4-60",
+    "label": "8",
+    "standardSocre": "0.735556"
+  },
+  {
+    "videoId": "动作8-5-105",
+    "label": "8",
+    "standardSocre": "0.855556"
+  },
+  {
+    "videoId": "动作8-5-23",
+    "label": "8",
+    "standardSocre": "0.778889"
+  },
+  {
+    "videoId": "动作8-5-37",
+    "label": "8",
+    "standardSocre": "0.817778"
+  },
+  {
+    "videoId": "动作8-5-51",
+    "label": "8",
+    "standardSocre": "0.646250"
+  },
+  {
+    "videoId": "动作8-5-63",
+    "label": "8",
+    "standardSocre": "0.748889"
+  },
+  {
+    "videoId": "动作8-5-85",
+    "label": "8",
+    "standardSocre": "0.716667"
+  },
+  {
+    "videoId": "动作8-5-86",
+    "label": "8",
+    "standardSocre": "0.652222"
+  },
+  {
+    "videoId": "动作8-6-10",
+    "label": "8",
+    "standardSocre": "0.605714"
+  },
+  {
+    "videoId": "动作8-5-9",
+    "label": "8",
+    "standardSocre": "0.806667"
+  },
+  {
+    "videoId": "动作8-6-24",
+    "label": "8",
+    "standardSocre": "0.727778"
+  },
+  {
+    "videoId": "动作8-6-37",
+    "label": "8",
+    "standardSocre": "0.611111"
+  },
+  {
+    "videoId": "动作8-8-10",
+    "label": "8",
+    "standardSocre": "0.770000"
+  },
+  {
+    "videoId": "动作8-8-11",
+    "label": "8",
+    "standardSocre": "0.795556"
+  },
+  {
+    "videoId": "动作8-8-46",
+    "label": "8",
+    "standardSocre": "0.633333"
+  },
+  {
+    "videoId": "动作8-8-47",
+    "label": "8",
+    "standardSocre": "0.655556"
+  },
+  {
+    "videoId": "动作8-8-48",
+    "label": "8",
+    "standardSocre": "0.763333"
+  },
+  {
+    "videoId": "动作8-9-17",
+    "label": "8",
+    "standardSocre": "0.662222"
+  },
+  {
+    "videoId": "动作8-9-18",
+    "label": "8",
+    "standardSocre": "0.673333"
+  },
+  {
+    "videoId": "动作8-9-53",
+    "label": "8",
+    "standardSocre": "0.857778"
+  },
+  {
+    "videoId": "动作8-9-54",
+    "label": "8",
+    "standardSocre": "0.784444"
+  },
+  {
+    "videoId": "动作8-9-55",
+    "label": "8",
+    "standardSocre": "0.737778"
+  },
+  {
+    "videoId": "reference_9",
+    "label": "9",
+    "standardSocre": "0.841111"
+  },
+  {
+    "videoId": "动作9-1-12",
+    "label": "9",
+    "standardSocre": "0.735556"
+  },
+  {
+    "videoId": "动作9-1-17",
+    "label": "9",
+    "standardSocre": "0.674444"
+  },
+  {
+    "videoId": "动作9-1-19",
+    "label": "9",
+    "standardSocre": "0.821111"
+  },
+  {
+    "videoId": "动作9-10-12",
+    "label": "9",
+    "standardSocre": "0.740000"
+  },
+  {
+    "videoId": "动作9-10-26",
+    "label": "9",
+    "standardSocre": "0.674444"
+  },
+  {
+    "videoId": "动作9-10-40",
+    "label": "9",
+    "standardSocre": "0.776667"
+  },
+  {
+    "videoId": "动作9-10-53",
+    "label": "9",
+    "standardSocre": "0.695556"
+  },
+  {
+    "videoId": "动作9-11-19",
+    "label": "9",
+    "standardSocre": "0.665556"
+  },
+  {
+    "videoId": "动作9-11-20",
+    "label": "9",
+    "standardSocre": "0.782222"
+  },
+  {
+    "videoId": "动作9-11-54",
+    "label": "9",
+    "standardSocre": "0.688889"
+  },
+  {
+    "videoId": "动作9-11-55",
+    "label": "9",
+    "standardSocre": "0.672222"
+  },
+  {
+    "videoId": "动作9-11-56",
+    "label": "9",
+    "standardSocre": "0.726667"
+  },
+  {
+    "videoId": "动作9-12-28",
+    "label": "9",
+    "standardSocre": "0.695556"
+  },
+  {
+    "videoId": "动作9-12-29",
+    "label": "9",
+    "standardSocre": "0.605556"
+  },
+  {
+    "videoId": "动作9-12-30",
+    "label": "9",
+    "standardSocre": "0.714444"
+  },
+  {
+    "videoId": "动作9-12-60",
+    "label": "9",
+    "standardSocre": "0.733333"
+  },
+  {
+    "videoId": "动作9-12-61",
+    "label": "9",
+    "standardSocre": "0.697778"
+  },
+  {
+    "videoId": "动作9-13-20",
+    "label": "9",
+    "standardSocre": "0.794444"
+  },
+  {
+    "videoId": "动作9-13-21",
+    "label": "9",
+    "standardSocre": "0.750000"
+  },
+  {
+    "videoId": "动作9-3-16",
+    "label": "9",
+    "standardSocre": "0.560000"
+  },
+  {
+    "videoId": "动作9-3-37",
+    "label": "9",
+    "standardSocre": "0.760000"
+  },
+  {
+    "videoId": "动作9-3-41",
+    "label": "9",
+    "standardSocre": "0.653333"
+  },
+  {
+    "videoId": "动作9-4-19",
+    "label": "9",
+    "standardSocre": "0.660000"
+  },
+  {
+    "videoId": "动作9-4-20",
+    "label": "9",
+    "standardSocre": "0.801111"
+  },
+  {
+    "videoId": "动作9-4-38",
+    "label": "9",
+    "standardSocre": "0.761111"
+  },
+  {
+    "videoId": "动作9-4-61",
+    "label": "9",
+    "standardSocre": "0.688889"
+  },
+  {
+    "videoId": "动作9-4-62",
+    "label": "9",
+    "standardSocre": "0.720000"
+  },
+  {
+    "videoId": "动作9-5-10",
+    "label": "9",
+    "standardSocre": "0.801111"
+  },
+  {
+    "videoId": "动作9-5-106",
+    "label": "9",
+    "standardSocre": "0.680000"
+  },
+  {
+    "videoId": "动作9-5-24",
+    "label": "9",
+    "standardSocre": "0.825556"
+  },
+  {
+    "videoId": "动作9-5-38",
+    "label": "9",
+    "standardSocre": "0.825556"
+  },
+  {
+    "videoId": "动作9-5-52",
+    "label": "9",
+    "standardSocre": "0.714444"
+  },
+  {
+    "videoId": "动作9-5-64",
+    "label": "9",
+    "standardSocre": "0.725556"
+  },
+  {
+    "videoId": "动作9-5-87",
+    "label": "9",
+    "standardSocre": "0.724444"
+  },
+  {
+    "videoId": "动作9-5-88",
+    "label": "9",
+    "standardSocre": "0.642222"
+  },
+  {
+    "videoId": "动作9-6-11",
+    "label": "9",
+    "standardSocre": "0.796667"
+  },
+  {
+    "videoId": "动作9-6-25",
+    "label": "9",
+    "standardSocre": "0.753333"
+  },
+  {
+    "videoId": "动作9-6-38",
+    "label": "9",
+    "standardSocre": "0.723333"
+  },
+  {
+    "videoId": "动作9-8-12",
+    "label": "9",
+    "standardSocre": "0.651111"
+  },
+  {
+    "videoId": "动作9-8-13",
+    "label": "9",
+    "standardSocre": "0.677778"
+  },
+  {
+    "videoId": "动作9-8-49",
+    "label": "9",
+    "standardSocre": "0.706667"
+  },
+  {
+    "videoId": "动作9-8-50",
+    "label": "9",
+    "standardSocre": "0.671111"
+  },
+  {
+    "videoId": "动作9-8-51",
+    "label": "9",
+    "standardSocre": "0.694444"
+  },
+  {
+    "videoId": "动作9-9-19",
+    "label": "9",
+    "standardSocre": "0.806667"
+  },
+  {
+    "videoId": "动作9-9-20",
+    "label": "9",
+    "standardSocre": "0.707778"
+  },
+  {
+    "videoId": "动作9-9-56",
+    "label": "9",
+    "standardSocre": "0.645556"
+  },
+  {
+    "videoId": "动作9-9-57",
+    "label": "9",
+    "standardSocre": "0.845556"
+  },
+  {
+    "videoId": "动作9-9-58",
+    "label": "9",
+    "standardSocre": "0.762222"
+  },
+  {
+    "videoId": "reference_140",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_141",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_142",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_143",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_144",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_145",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_146",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_147",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_148",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_149",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_150",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_151",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_152",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_153",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_154",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_155",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_156",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_157",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_158",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_159",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_160",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_161",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_162",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_163",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_164",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_165",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_166",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_167",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_168",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_169",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_170",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_171",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_172",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_173",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_174",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_175",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_176",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_177",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_178",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_179",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_180",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_181",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_182",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_183",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_184",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_185",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_186",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_187",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_188",
+    "label": "14",
+    "standardSocre": null
+  },
+  {
+    "videoId": "reference_189",
+    "label": "14",
+    "standardSocre": null
+  }
+]

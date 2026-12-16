@@ -1,0 +1,2341 @@
+{
+  "complete": true,
+  "entries": [
+    {
+      "sample_id": "standard_10",
+      "person_id": null,
+      "action_idx": 10,
+      "role": "reference",
+      "keypoints": "10/standard_10.npz",
+      "keypoints_sha256": "2f86c9b581e27bd9eba8f78dfef37e0c58c2a1f48e068f428e05c7c378eb14c2"
+    },
+    {
+      "sample_id": "动作10-1-13",
+      "person_id": 1,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-1-13.npz",
+      "keypoints_sha256": "c34682b02d9a5365e0cb955e221a09416a3ed6dafe1784d79b5e53142592e33c"
+    },
+    {
+      "sample_id": "动作10-1-2",
+      "person_id": 1,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-1-2.npz",
+      "keypoints_sha256": "b65653c9c3c7c181861d0cc7f2773dd2dbe271bca148fff317a42371d8d98a9d"
+    },
+    {
+      "sample_id": "动作10-1-8",
+      "person_id": 1,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-1-8.npz",
+      "keypoints_sha256": "6cad280009fd7d42c4085ec03cf55db6828c767b59239177215b1c65d74f68dc"
+    },
+    {
+      "sample_id": "动作10-10-13",
+      "person_id": 10,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-10-13.npz",
+      "keypoints_sha256": "94776915a36a6103727b7c2def336446284bf2a0692a8ef24ab31d14cb932d1d"
+    },
+    {
+      "sample_id": "动作10-10-27",
+      "person_id": 10,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-10-27.npz",
+      "keypoints_sha256": "53320f1cbb48f91b2433aa717b51e4296a6ba6359c061876891f3bc02a31193f"
+    },
+    {
+      "sample_id": "动作10-10-41",
+      "person_id": 10,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-10-41.npz",
+      "keypoints_sha256": "5f2079d844b1e04fca086b6fabbe8453fe27d5da6afb9dffc3bbe89dfb3780f7"
+    },
+    {
+      "sample_id": "动作10-10-54",
+      "person_id": 10,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-10-54.npz",
+      "keypoints_sha256": "ea439fdf291232bc5281ccf9dbd61c59b7eceed9aa0d81beea7a7889299b821e"
+    },
+    {
+      "sample_id": "动作10-11-21",
+      "person_id": 11,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-11-21.npz",
+      "keypoints_sha256": "d02a4298a52ac9880c5a454f7796d17356e4ffafa5ed611d20bcd2c049d38a5f"
+    },
+    {
+      "sample_id": "动作10-11-22",
+      "person_id": 11,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-11-22.npz",
+      "keypoints_sha256": "af59c668ffb8381e531efdc7b2247c2fcf8ebeade7f590c01c323c647b0eee1e"
+    },
+    {
+      "sample_id": "动作10-11-57",
+      "person_id": 11,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-11-57.npz",
+      "keypoints_sha256": "dfa017de92341fc4383867a4a5024b22a23f93ab2e3df471aad82ae1c2f94ae3"
+    },
+    {
+      "sample_id": "动作10-11-58",
+      "person_id": 11,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-11-58.npz",
+      "keypoints_sha256": "42061d05d48c5d515fa8f3291ca205bdf1f3e17baf03235a7abab65f2cd9bea7"
+    },
+    {
+      "sample_id": "动作10-11-59",
+      "person_id": 11,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-11-59.npz",
+      "keypoints_sha256": "59f292590a9ecad4b8f0bb46eccd781709174caf4b69855cc177eb6aca60f996"
+    },
+    {
+      "sample_id": "动作10-12-31",
+      "person_id": 12,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-12-31.npz",
+      "keypoints_sha256": "5c4f5e042d7f1dc02032a7239f2dd7d6eb6d8887f8a94a12f39647c684f347c2"
+    },
+    {
+      "sample_id": "动作10-12-32",
+      "person_id": 12,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-12-32.npz",
+      "keypoints_sha256": "7369067366835118b301dead25b7bbce3c5228460aabaaa4c0368d3d6747db3e"
+    },
+    {
+      "sample_id": "动作10-12-33",
+      "person_id": 12,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-12-33.npz",
+      "keypoints_sha256": "93f4ec2840df7492007dcfa6ea56c370de2b0c2fe2f2c554095cdf91dad930fb"
+    },
+    {
+      "sample_id": "动作10-12-62",
+      "person_id": 12,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-12-62.npz",
+      "keypoints_sha256": "a6b571a436cfd1a9e5bdcb2380c630a18f058958646a9865bfd375940896387e"
+    },
+    {
+      "sample_id": "动作10-12-63",
+      "person_id": 12,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-12-63.npz",
+      "keypoints_sha256": "349f19b7de244929039999a22b8a0c15ac39f360e1fbb33095a5178f9489baa1"
+    },
+    {
+      "sample_id": "动作10-13-22",
+      "person_id": 13,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-13-22.npz",
+      "keypoints_sha256": "c9f0537da1be956695fd3d91647b95a0ef8503ffd37128109f72c7ec653ac051"
+    },
+    {
+      "sample_id": "动作10-13-23",
+      "person_id": 13,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-13-23.npz",
+      "keypoints_sha256": "73bc35b4b413af8ebd2223fd4adfe81c1db3224ba47f8f47e8e88dee80c0407d"
+    },
+    {
+      "sample_id": "动作10-3-15",
+      "person_id": 3,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-3-15.npz",
+      "keypoints_sha256": "e054facc697844a37ba569d699e289e2e19710881caf1a37f9c7d7f02957cd4a"
+    },
+    {
+      "sample_id": "动作10-3-3",
+      "person_id": 3,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-3-3.npz",
+      "keypoints_sha256": "e14a145ad915e1959219d0dd6ab1f6782f9d49a5a01fed3a6ae5a074d00d9dd7"
+    },
+    {
+      "sample_id": "动作10-3-32",
+      "person_id": 3,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-3-32.npz",
+      "keypoints_sha256": "75e3cf2c15389c0e8eaf03a38bb50f5067b202b54b70f54ff2c7606ed5a98845"
+    },
+    {
+      "sample_id": "动作10-4-21",
+      "person_id": 4,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-4-21.npz",
+      "keypoints_sha256": "7fe2481580b89e32679603a6ba7cc9e9e6c99fb52492e78ed5f1f9960bbf050d"
+    },
+    {
+      "sample_id": "动作10-4-22",
+      "person_id": 4,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-4-22.npz",
+      "keypoints_sha256": "2edd41d4b76641265dbecd971b60e1b4de7a7ce950b709a6c6d82f3e055b0bdc"
+    },
+    {
+      "sample_id": "动作10-4-39",
+      "person_id": 4,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-4-39.npz",
+      "keypoints_sha256": "e12c06a7bcb8027df0835c2f80db3e3f366b501de5c97e08a2384f472861e6da"
+    },
+    {
+      "sample_id": "动作10-4-63",
+      "person_id": 4,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-4-63.npz",
+      "keypoints_sha256": "417dae2ee833565d3d0e67e2c781af0bf918ad3833efcda3a32e6e5709fefe02"
+    },
+    {
+      "sample_id": "动作10-4-64",
+      "person_id": 4,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-4-64.npz",
+      "keypoints_sha256": "80fbc78fd07d3c59fbb89e677e55951e01dbcec2393d1bcf2d4524297f517a14"
+    },
+    {
+      "sample_id": "动作10-5-107",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-107.npz",
+      "keypoints_sha256": "9e8cc8e3fa5028c1c1469aad140bcda8f5c5a15024fba360e5b0937b91683cd3"
+    },
+    {
+      "sample_id": "动作10-5-11",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-11.npz",
+      "keypoints_sha256": "a23e8eb194fda908b308b33083668e3a94015a519bc4e3e4a62f4ee5e1a01790"
+    },
+    {
+      "sample_id": "动作10-5-25",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-25.npz",
+      "keypoints_sha256": "5c21838a3885b19c377cc17ccb0c5b21fc150abc41e57ea3e6bc39b0bf92a81f"
+    },
+    {
+      "sample_id": "动作10-5-39",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-39.npz",
+      "keypoints_sha256": "17831e0e09cc531f269e729396a6048d755baa5fdbdb051494f4e527b5e15ec6"
+    },
+    {
+      "sample_id": "动作10-5-53",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-53.npz",
+      "keypoints_sha256": "156748a7b1db017a037f748f61f1779f31ede5dba58316796917c0e2da6b2f8c"
+    },
+    {
+      "sample_id": "动作10-5-65",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-65.npz",
+      "keypoints_sha256": "99425509f3a5af60a0244691ddf25da80877903fe7bd9f529b64db6e3fe09619"
+    },
+    {
+      "sample_id": "动作10-5-89",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-89.npz",
+      "keypoints_sha256": "2b7d212a8e36a0a3ab9a19046d8fc60832856e72d03cc0d790244ced20f89890"
+    },
+    {
+      "sample_id": "动作10-5-90",
+      "person_id": 5,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-5-90.npz",
+      "keypoints_sha256": "d0aba7d6b21da265595e861fd8cfd718290f6c90302fc41c460213128bd756c0"
+    },
+    {
+      "sample_id": "动作10-6-12",
+      "person_id": 6,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-6-12.npz",
+      "keypoints_sha256": "0ddab005cc93df7a54056eff3dcef92fe9ed1e038dbb70aae62d0b6df0a99e97"
+    },
+    {
+      "sample_id": "动作10-6-26",
+      "person_id": 6,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-6-26.npz",
+      "keypoints_sha256": "5ab24bcccab2372a52b8edec436bcee41ffb1fab1885ebe44c80aea9c20cb47b"
+    },
+    {
+      "sample_id": "动作10-6-39",
+      "person_id": 6,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-6-39.npz",
+      "keypoints_sha256": "f935efbebfd60f54eb67d3166adfda7cf510b24278774f3c3ddc1fc63e8d02c5"
+    },
+    {
+      "sample_id": "动作10-8-10",
+      "person_id": 8,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-8-10.npz",
+      "keypoints_sha256": "58b916439f5bf95feffe8978d1e649a59815ba3b5a49e26cb667ddab2f3d875d"
+    },
+    {
+      "sample_id": "动作10-8-14",
+      "person_id": 8,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-8-14.npz",
+      "keypoints_sha256": "70a78f944d71702b3609d1e4a2d41ad91b3616529553630e11bcdd2fac5e24f9"
+    },
+    {
+      "sample_id": "动作10-8-52",
+      "person_id": 8,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-8-52.npz",
+      "keypoints_sha256": "2384ee4c214a7d9034993fd1ebd2a2fab1964560012d1b27d50e4ded10725021"
+    },
+    {
+      "sample_id": "动作10-8-53",
+      "person_id": 8,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-8-53.npz",
+      "keypoints_sha256": "d9273c2ff374df4988e4b28c70252f3d43596f8f6ee696b1e474992d7b986567"
+    },
+    {
+      "sample_id": "动作10-8-54",
+      "person_id": 8,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-8-54.npz",
+      "keypoints_sha256": "f2a4aff87c1c8bb76abc0aa391571be4c77251735f108c8b44bdc1fd8fce3888"
+    },
+    {
+      "sample_id": "动作10-9-21",
+      "person_id": 9,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-9-21.npz",
+      "keypoints_sha256": "dff30b6d58f1b4e20f43f307328cf6dd38f26184116988f9f43ac6f86bcba958"
+    },
+    {
+      "sample_id": "动作10-9-22",
+      "person_id": 9,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-9-22.npz",
+      "keypoints_sha256": "6aee474ef870f25175e23092f6dd9e9cac5cb56afd5e7ab9fb9b83a93ac7eb5b"
+    },
+    {
+      "sample_id": "动作10-9-59",
+      "person_id": 9,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-9-59.npz",
+      "keypoints_sha256": "e81bd8ab65341c6355a160e4f16c034e0fcbc11397b38c0086ec1c54c7fb6b6f"
+    },
+    {
+      "sample_id": "动作10-9-60",
+      "person_id": 9,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-9-60.npz",
+      "keypoints_sha256": "a8a9bc064d2509ecf1a2432377c4cef57c9833733ce8d53a8a8c471ab2e7c5a6"
+    },
+    {
+      "sample_id": "动作10-9-61",
+      "person_id": 9,
+      "action_idx": 10,
+      "role": "subject",
+      "keypoints": "10/动作10-9-61.npz",
+      "keypoints_sha256": "13b735250c612e35a352efc757493a79d3a142fcfabd9b933b4a59a5d4c3b05c"
+    },
+    {
+      "sample_id": "standard_11",
+      "person_id": null,
+      "action_idx": 11,
+      "role": "reference",
+      "keypoints": "11/standard_11.npz",
+      "keypoints_sha256": "b30e3a2965840f5e13b4a7ce0fc30de89c384b91ec1e4b59a495e30061594eb1"
+    },
+    {
+      "sample_id": "动作11-1-15",
+      "person_id": 1,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-1-15.npz",
+      "keypoints_sha256": "9dff7ee7ce6b163a41a714cda44edfceda169630d2e7c2bf02c0152481f60601"
+    },
+    {
+      "sample_id": "动作11-1-20",
+      "person_id": 1,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-1-20.npz",
+      "keypoints_sha256": "3a0c720e00dfef94831c5b528b1726f057f39ed671c85f168f75b37976ae4016"
+    },
+    {
+      "sample_id": "动作11-10-14",
+      "person_id": 10,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-10-14.npz",
+      "keypoints_sha256": "1ed2e9f7a488d5ad2ccd3ebdf3b1ea15beb8157735551bc6ef070f2107e33cef"
+    },
+    {
+      "sample_id": "动作11-10-28",
+      "person_id": 10,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-10-28.npz",
+      "keypoints_sha256": "ded694e4c1667fb97493775ef78c3e78b047040f7d5a78404d8d168d85275059"
+    },
+    {
+      "sample_id": "动作11-10-42",
+      "person_id": 10,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-10-42.npz",
+      "keypoints_sha256": "480504cf6b03c0c6cd19db75a4878109b18aca89a29658dc2e13541e974d190e"
+    },
+    {
+      "sample_id": "动作11-10-55",
+      "person_id": 10,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-10-55.npz",
+      "keypoints_sha256": "4afb3bf704cfc0e9983226a9524b8c8950543d73da2945100f1514488efa2468"
+    },
+    {
+      "sample_id": "动作11-11-23",
+      "person_id": 11,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-11-23.npz",
+      "keypoints_sha256": "f5ddb51276dac3828a8a652d8373aab05114fb0a308197e5c6aaa0f00826dcfa"
+    },
+    {
+      "sample_id": "动作11-11-24",
+      "person_id": 11,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-11-24.npz",
+      "keypoints_sha256": "76fbb269ce32bf2cb75ece18a1782146fb10dc4f5b32d470a01cd8f6ddd0d90c"
+    },
+    {
+      "sample_id": "动作11-11-60",
+      "person_id": 11,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-11-60.npz",
+      "keypoints_sha256": "0b17ca8056222f4f5c798a707aa772ded765b9146eb5139046e5f72a863ce83c"
+    },
+    {
+      "sample_id": "动作11-11-61",
+      "person_id": 11,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-11-61.npz",
+      "keypoints_sha256": "43586ee0626ff3fd2e4cab83600b508551f2b4cad4f4403f8f7454d2f54c0026"
+    },
+    {
+      "sample_id": "动作11-11-62",
+      "person_id": 11,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-11-62.npz",
+      "keypoints_sha256": "e6fd5879409cd2070f595f7dae194c1f43347431114b68da4ab054e20bf458c7"
+    },
+    {
+      "sample_id": "动作11-12-34",
+      "person_id": 12,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-12-34.npz",
+      "keypoints_sha256": "8896d9ed2cc6dc1ee1c02f5d68e80b097ed82ee7566465d7b1ec0f9f8da30cb3"
+    },
+    {
+      "sample_id": "动作11-12-35",
+      "person_id": 12,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-12-35.npz",
+      "keypoints_sha256": "e86f9e9ab82741359cefba2e5e23d7ab75fb823743f69100c7cb639f4c514126"
+    },
+    {
+      "sample_id": "动作11-12-36",
+      "person_id": 12,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-12-36.npz",
+      "keypoints_sha256": "f3ef7592e1da05f88dfb0b1c922ecfa4b85f2695cb523a61c4aac4a23fa96cdf"
+    },
+    {
+      "sample_id": "动作11-12-64",
+      "person_id": 12,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-12-64.npz",
+      "keypoints_sha256": "85e06d2ff67795777bc2bf60294b3834f52b42cdb8478b0422dfc8af024303e9"
+    },
+    {
+      "sample_id": "动作11-12-65",
+      "person_id": 12,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-12-65.npz",
+      "keypoints_sha256": "8dd2e915f18c6052d1ec5d43ad31dbdd87263e2b65e77262eda7fdb8970014ea"
+    },
+    {
+      "sample_id": "动作11-13-24",
+      "person_id": 13,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-13-24.npz",
+      "keypoints_sha256": "2bc151aeba4c8cc6def969ba318e2db7bda6c0a56578f668bcdc22b03eb3f7a1"
+    },
+    {
+      "sample_id": "动作11-13-25",
+      "person_id": 13,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-13-25.npz",
+      "keypoints_sha256": "62dde85635b3862a54d5447695e6f7168e14d829bed8a7b73835ee1ad837a664"
+    },
+    {
+      "sample_id": "动作11-3-23",
+      "person_id": 3,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-3-23.npz",
+      "keypoints_sha256": "3446743bdc85bd81dc0088132987224c95ec9a43aa5717207eef84c18ef5da9a"
+    },
+    {
+      "sample_id": "动作11-3-4",
+      "person_id": 3,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-3-4.npz",
+      "keypoints_sha256": "e1b8cd3ab9a78599702a78e8da5e452bbdb44aa33642d10007635a8f42b240a0"
+    },
+    {
+      "sample_id": "动作11-3-5",
+      "person_id": 3,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-3-5.npz",
+      "keypoints_sha256": "3b2b71aee5d318496e0ab5d2d37344d88915038cf378e55da0e618491a42575c"
+    },
+    {
+      "sample_id": "动作11-4-23",
+      "person_id": 4,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-4-23.npz",
+      "keypoints_sha256": "915b4264c278972c900fa8e607ebb5f64e57d4adfa7951ff99303a240080795e"
+    },
+    {
+      "sample_id": "动作11-4-24",
+      "person_id": 4,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-4-24.npz",
+      "keypoints_sha256": "b0de15e0ef1be6f15ad0353a83d070b25efd5244a5a5946a677248512931251e"
+    },
+    {
+      "sample_id": "动作11-4-40",
+      "person_id": 4,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-4-40.npz",
+      "keypoints_sha256": "9cd43aefd36cc1183fa79a080701bb7d9a5d2bc79db41589ca16f001364e463a"
+    },
+    {
+      "sample_id": "动作11-4-65",
+      "person_id": 4,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-4-65.npz",
+      "keypoints_sha256": "8105b044c8992d3c3085f988678d4b8b050d921226b65dcce53d42595ccf9ffe"
+    },
+    {
+      "sample_id": "动作11-4-66",
+      "person_id": 4,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-4-66.npz",
+      "keypoints_sha256": "2c809e03d7611e2089b1944cfba40e7f5b98f10e2ff539ad2d53499318c6395d"
+    },
+    {
+      "sample_id": "动作11-5-108",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-108.npz",
+      "keypoints_sha256": "e79f44f6a758db99c6131215dfe252268afb439a8aab07b3fc2618daf7dfcbe4"
+    },
+    {
+      "sample_id": "动作11-5-12",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-12.npz",
+      "keypoints_sha256": "b2acc1d186f37dc2aedc63502e8d203ba8896c939f8216b9912c7acd8b696d61"
+    },
+    {
+      "sample_id": "动作11-5-26",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-26.npz",
+      "keypoints_sha256": "34f63f47112bb217216bcfb786ba8889ed880183cd616e494ba9577fadb98aac"
+    },
+    {
+      "sample_id": "动作11-5-40",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-40.npz",
+      "keypoints_sha256": "47c92c4af27abafa7777ac4df78fd20abdc4a55b29cd8f6e0fb0ba20a12407f4"
+    },
+    {
+      "sample_id": "动作11-5-54",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-54.npz",
+      "keypoints_sha256": "17201f5125ed75cfffac228c908019cc009d8748bfffc179e01a350aa4800005"
+    },
+    {
+      "sample_id": "动作11-5-66",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-66.npz",
+      "keypoints_sha256": "e23c9d01d2751403a8f91cbc7b5277e5d64d79df55c37b767872f3d138463df2"
+    },
+    {
+      "sample_id": "动作11-5-91",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-91.npz",
+      "keypoints_sha256": "981508c803e30087bbfa46d89706d8a38ec905014f4b9e6b3989bb4c97af2cf0"
+    },
+    {
+      "sample_id": "动作11-5-92",
+      "person_id": 5,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-5-92.npz",
+      "keypoints_sha256": "facd01390e2517f1273ac6a5b38d6d60921a5d010bb1d4ad7b7fc204cc421bee"
+    },
+    {
+      "sample_id": "动作11-6-13",
+      "person_id": 6,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-6-13.npz",
+      "keypoints_sha256": "31bce8196028c2498cba6e3873738f56bc8dc41ed0f81b2a6e8c34f7f7ccae01"
+    },
+    {
+      "sample_id": "动作11-6-27",
+      "person_id": 6,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-6-27.npz",
+      "keypoints_sha256": "2c936235e86226ab8fb26799986c7e0e5fdd7ca71e6b46da8d31fa26a1ef806d"
+    },
+    {
+      "sample_id": "动作11-6-40",
+      "person_id": 6,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-6-40.npz",
+      "keypoints_sha256": "acdc13b4e1f87a369de0456c27de7b7534c870d59715327fa46c2824381de6ba"
+    },
+    {
+      "sample_id": "动作11-8-16",
+      "person_id": 8,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-8-16.npz",
+      "keypoints_sha256": "6cf662bd8f385673a51b30fc3f634ea250387ab5f2e3b49fcf30405170bbd008"
+    },
+    {
+      "sample_id": "动作11-8-17",
+      "person_id": 8,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-8-17.npz",
+      "keypoints_sha256": "c758f03aae874b3586ef0360f4ea2069e63608664b87f6f7d184d6647df7e4c3"
+    },
+    {
+      "sample_id": "动作11-8-55",
+      "person_id": 8,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-8-55.npz",
+      "keypoints_sha256": "12673934d26fba1dad0fdffadc6f040202e2e54781c77b5e8a312b2c9660209b"
+    },
+    {
+      "sample_id": "动作11-8-56",
+      "person_id": 8,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-8-56.npz",
+      "keypoints_sha256": "030054804982944c11448a9ee1a900748c568ad60c0d22a6f5afdcc4f91163f4"
+    },
+    {
+      "sample_id": "动作11-8-57",
+      "person_id": 8,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-8-57.npz",
+      "keypoints_sha256": "6078705fa6e3745a05c3155ff69944a4c1f3598deeb67605575188d0c47c6629"
+    },
+    {
+      "sample_id": "动作11-9-23",
+      "person_id": 9,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-9-23.npz",
+      "keypoints_sha256": "9a962f23a3e7322b12d0e85ac81413ed83a76b93eda018b48d7849d6eaad0659"
+    },
+    {
+      "sample_id": "动作11-9-24",
+      "person_id": 9,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-9-24.npz",
+      "keypoints_sha256": "4e0ec3fc5dc5ec678b48bb279852951aa87b9ca38f45b5441f07b54ea54b095a"
+    },
+    {
+      "sample_id": "动作11-9-62",
+      "person_id": 9,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-9-62.npz",
+      "keypoints_sha256": "f319203fdc6aee12430ae4d37a246e441cdeda98ecf1eb629ebb8be53fce754c"
+    },
+    {
+      "sample_id": "动作11-9-63",
+      "person_id": 9,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-9-63.npz",
+      "keypoints_sha256": "0e7c1deede51240fe06929acd2209b67185c24e7fcd692c73ae5acb2c431ae2e"
+    },
+    {
+      "sample_id": "动作11-9-64",
+      "person_id": 9,
+      "action_idx": 11,
+      "role": "subject",
+      "keypoints": "11/动作11-9-64.npz",
+      "keypoints_sha256": "2bc44fb86a3fe55e5f5b6917bb5186c26760680874dc2e7010922a4975765710"
+    },
+    {
+      "sample_id": "standard_12",
+      "person_id": null,
+      "action_idx": 12,
+      "role": "reference",
+      "keypoints": "12/standard_12.npz",
+      "keypoints_sha256": "46d9953995ed646e81b7a89492781c410d8a8b72aaf55d87ed31b42f8cafed62"
+    },
+    {
+      "sample_id": "动作12-1-21",
+      "person_id": 1,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-1-21.npz",
+      "keypoints_sha256": "108efc4e49fa774658e050d13089c51b054e64cd96e80b4b72ce4dc984c35996"
+    },
+    {
+      "sample_id": "动作12-1-9",
+      "person_id": 1,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-1-9.npz",
+      "keypoints_sha256": "27fdb437701dd8ca2f667d4d1a5598ca53a7c19ac2518a3dd92684d00a6884af"
+    },
+    {
+      "sample_id": "动作12-10-15",
+      "person_id": 10,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-10-15.npz",
+      "keypoints_sha256": "5467a02e8ae4d8a82d9d3628bf67719947f6e7602c8952d4751facba1776f5e0"
+    },
+    {
+      "sample_id": "动作12-10-29",
+      "person_id": 10,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-10-29.npz",
+      "keypoints_sha256": "908f56001f7083bd3d0b55bdf996ad8db06862f66182e19a6a356563f902110e"
+    },
+    {
+      "sample_id": "动作12-10-43",
+      "person_id": 10,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-10-43.npz",
+      "keypoints_sha256": "8e13dcedbaf8da3285225d866afe47cc3a81150e3f490f1691043d8086c725a2"
+    },
+    {
+      "sample_id": "动作12-10-56",
+      "person_id": 10,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-10-56.npz",
+      "keypoints_sha256": "4424361cfe92a9340c5ac67085458a17d722676aaf6ec18e707f1c16ff48a9c6"
+    },
+    {
+      "sample_id": "动作12-11-25",
+      "person_id": 11,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-11-25.npz",
+      "keypoints_sha256": "ee6f8dff552ef5277e9d841e1f58980b3d54274773a808d35617505118452712"
+    },
+    {
+      "sample_id": "动作12-11-26",
+      "person_id": 11,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-11-26.npz",
+      "keypoints_sha256": "7c4872bcad585721328b27ebb89b38b372b4ee7ff31a354edf79bd83402edc35"
+    },
+    {
+      "sample_id": "动作12-11-63",
+      "person_id": 11,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-11-63.npz",
+      "keypoints_sha256": "1a845e230aa2198a8854807e51c615088805082c48649944b4f7b5903f156673"
+    },
+    {
+      "sample_id": "动作12-11-64",
+      "person_id": 11,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-11-64.npz",
+      "keypoints_sha256": "8ecd1903370011bdca495edef6bf7b1b993017ca033963292c3289108c8640e2"
+    },
+    {
+      "sample_id": "动作12-11-65",
+      "person_id": 11,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-11-65.npz",
+      "keypoints_sha256": "8d036433a7fdca3e09358e50e3af6bbcc6e4a746257e3297815df1e7ed11d761"
+    },
+    {
+      "sample_id": "动作12-12-37",
+      "person_id": 12,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-12-37.npz",
+      "keypoints_sha256": "e3d88084d658a7ef0b1507401de6f9f8b1102235c31cd07fc18d898d70a0dd42"
+    },
+    {
+      "sample_id": "动作12-12-38",
+      "person_id": 12,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-12-38.npz",
+      "keypoints_sha256": "61bd62e1f46f7ba8aa4e732c14abe810d8b5323582369885dc0377541052d6b3"
+    },
+    {
+      "sample_id": "动作12-12-45",
+      "person_id": 12,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-12-45.npz",
+      "keypoints_sha256": "4a39eaff6ebd07850264215276322d557b25d9386ae55d0a67af996428c4abb3"
+    },
+    {
+      "sample_id": "动作12-12-66",
+      "person_id": 12,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-12-66.npz",
+      "keypoints_sha256": "a34db5f2bcfd3ce378d456f994e252858d3a61e3165c79222a1efc9a967807f0"
+    },
+    {
+      "sample_id": "动作12-12-67",
+      "person_id": 12,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-12-67.npz",
+      "keypoints_sha256": "e8600f58e946dbc95d10a1c0e133620177c24955d77f0f7a185b4151dbb1d0d9"
+    },
+    {
+      "sample_id": "动作12-13-26",
+      "person_id": 13,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-13-26.npz",
+      "keypoints_sha256": "157cdac48878375c9bf8beca00df0c4c0092efda74f2edf3b065229fe9c15538"
+    },
+    {
+      "sample_id": "动作12-13-27",
+      "person_id": 13,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-13-27.npz",
+      "keypoints_sha256": "307b8b36462ca30c5c3b5f7b2088caa148cabc78686ec3ef114f0b36ebfa0986"
+    },
+    {
+      "sample_id": "动作12-3-17",
+      "person_id": 3,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-3-17.npz",
+      "keypoints_sha256": "df9fd8d79a9b5ab6bf5c1fe1c776351c05b61204e4354cf38a3fd5a950382df3"
+    },
+    {
+      "sample_id": "动作12-3-38",
+      "person_id": 3,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-3-38.npz",
+      "keypoints_sha256": "8ae6c9c3f71513f18eef41b96b7e908e7d9e5703f1b0f320a2c0f724c345ca95"
+    },
+    {
+      "sample_id": "动作12-3-8",
+      "person_id": 3,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-3-8.npz",
+      "keypoints_sha256": "039010cf3069e45bdf9f31bdfb6ad8fbad7d8e01ff690d5d87dcaefc15e2e73a"
+    },
+    {
+      "sample_id": "动作12-4-25",
+      "person_id": 4,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-4-25.npz",
+      "keypoints_sha256": "7ded931bfcf76417adf9bd4c57161e18bd9ae3613df3f266582523726c22c455"
+    },
+    {
+      "sample_id": "动作12-4-26",
+      "person_id": 4,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-4-26.npz",
+      "keypoints_sha256": "745fd5b6fd8c68d2e0cd7b94bf637b017215ef22594b882b9b236e22dde90a7f"
+    },
+    {
+      "sample_id": "动作12-4-41",
+      "person_id": 4,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-4-41.npz",
+      "keypoints_sha256": "6a9d173f3234da2b8641c4eee01547d3c53235dde6edd92876d333654df5a52e"
+    },
+    {
+      "sample_id": "动作12-4-67",
+      "person_id": 4,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-4-67.npz",
+      "keypoints_sha256": "02c7103ee14774d137f93cae1cdb35bf01a47ac7abbef093f13d162a7a54bae3"
+    },
+    {
+      "sample_id": "动作12-4-68",
+      "person_id": 4,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-4-68.npz",
+      "keypoints_sha256": "8b4e12417fc56e9febbe876f2dba75d014fa352a3f3848fc5a394d47b7bbe61f"
+    },
+    {
+      "sample_id": "动作12-5-109",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-109.npz",
+      "keypoints_sha256": "4129832c0c0621ad1b516fd3f77c9ddef39d1c31a31cf708b610907c271dd295"
+    },
+    {
+      "sample_id": "动作12-5-13",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-13.npz",
+      "keypoints_sha256": "0831148f83dcf787ef5e7e9ddc67ae20aa576f4192c2e8b854215f8ddd32f3b8"
+    },
+    {
+      "sample_id": "动作12-5-27",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-27.npz",
+      "keypoints_sha256": "9a47da733a69f71c9fac2e8bcf2ac2e3030cbe52515024c0086ab9dbd66f464d"
+    },
+    {
+      "sample_id": "动作12-5-41",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-41.npz",
+      "keypoints_sha256": "bc5f4df20333f66a0bf33eb79e5679b42f1474b06a071426b1753fdfe9e44801"
+    },
+    {
+      "sample_id": "动作12-5-55",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-55.npz",
+      "keypoints_sha256": "53f1e7247f0f314a148c3fb971846a4d78cc32fa9a2efe424be791eaa0acec61"
+    },
+    {
+      "sample_id": "动作12-5-67",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-67.npz",
+      "keypoints_sha256": "b30e6897639b01536cf641a4a2221f926b4e39ad6ab061fc8d875fae47791e1b"
+    },
+    {
+      "sample_id": "动作12-5-93",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-93.npz",
+      "keypoints_sha256": "8721fc4f1b81286e4bde4e77e3811fc499e2be9023c585440e4aed5d64fa0401"
+    },
+    {
+      "sample_id": "动作12-5-94",
+      "person_id": 5,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-5-94.npz",
+      "keypoints_sha256": "6fd8fca261fce464d5eacc9ed833947a3458774916c475f2d921af560fbe6cc5"
+    },
+    {
+      "sample_id": "动作12-6-14",
+      "person_id": 6,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-6-14.npz",
+      "keypoints_sha256": "a6903219afa4f4d6cefcdbd38f63da537f0e34b7e95dfeb74385116006c8e717"
+    },
+    {
+      "sample_id": "动作12-6-28",
+      "person_id": 6,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-6-28.npz",
+      "keypoints_sha256": "d8bbbf9f4c81419bc12598fedebd5ae647715e9d35d0c7f0e3b752a2acdc7cc3"
+    },
+    {
+      "sample_id": "动作12-6-41",
+      "person_id": 6,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-6-41.npz",
+      "keypoints_sha256": "bd473cbfe39b5bde31c61785cf706a0643cf73ec10314268f56aefefaeca215e"
+    },
+    {
+      "sample_id": "动作12-8-18",
+      "person_id": 8,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-8-18.npz",
+      "keypoints_sha256": "65758d40fcb15e3de6fecc5bd6850a41f0793fb854314e0199e74e21b53dd829"
+    },
+    {
+      "sample_id": "动作12-8-19",
+      "person_id": 8,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-8-19.npz",
+      "keypoints_sha256": "5bb7593372d90290999ab5a716b4a02683d9dadba29f48b9a2b4877af0c109a4"
+    },
+    {
+      "sample_id": "动作12-8-58",
+      "person_id": 8,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-8-58.npz",
+      "keypoints_sha256": "66b2ef21a91586f9142b590e6b77f3f6a826f9ee46d64d639251280c8fa96cb6"
+    },
+    {
+      "sample_id": "动作12-8-59",
+      "person_id": 8,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-8-59.npz",
+      "keypoints_sha256": "e13a5cb369849df4e406eab40ca83196775ff3f7839f95e1d6e031fbbc29e19f"
+    },
+    {
+      "sample_id": "动作12-8-60",
+      "person_id": 8,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-8-60.npz",
+      "keypoints_sha256": "983b6aaf5a4f0d7113fddf5c148992e4ae96fd80d889f5c9aafe5355bd4a7323"
+    },
+    {
+      "sample_id": "动作12-9-25",
+      "person_id": 9,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-9-25.npz",
+      "keypoints_sha256": "93f6c3c90f07b5c3eb3a7555b29e4dc06b6ee7c1c712329234e604c7c2521f2e"
+    },
+    {
+      "sample_id": "动作12-9-26",
+      "person_id": 9,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-9-26.npz",
+      "keypoints_sha256": "0e84e0993fd1119e1deab4b95d10c1c6717002abffe639f5f866cae49e9c232c"
+    },
+    {
+      "sample_id": "动作12-9-65",
+      "person_id": 9,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-9-65.npz",
+      "keypoints_sha256": "f6d53d13029b2cc8a11d0d899faeaeddb9ee731765f3ad98fd9f1429e175aeb7"
+    },
+    {
+      "sample_id": "动作12-9-66",
+      "person_id": 9,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-9-66.npz",
+      "keypoints_sha256": "5c2eac4efb388e3ef9f6ddc5677bc00fbc7dd4ca263c1ad5826c3e12898f4deb"
+    },
+    {
+      "sample_id": "动作12-9-67",
+      "person_id": 9,
+      "action_idx": 12,
+      "role": "subject",
+      "keypoints": "12/动作12-9-67.npz",
+      "keypoints_sha256": "15ec62a226cdf2531a98c7b93c62ddd63a1946b56b50196133e2630994ca17a2"
+    },
+    {
+      "sample_id": "standard_13",
+      "person_id": null,
+      "action_idx": 13,
+      "role": "reference",
+      "keypoints": "13/standard_13.npz",
+      "keypoints_sha256": "891fd4a4cdeb4cd56a009e81d213449029d4798bb010facc89cdb56d60b4775d"
+    },
+    {
+      "sample_id": "动作13-1-11",
+      "person_id": 1,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-1-11.npz",
+      "keypoints_sha256": "f40d1d18e5c73a1caa0c601d90b74f526e5f96f244dcf889019892e29b4d29ac"
+    },
+    {
+      "sample_id": "动作13-1-28",
+      "person_id": 1,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-1-28.npz",
+      "keypoints_sha256": "3f44834223a68cec219acefae30ddc5644cad52d453404cb604939521c7988c4"
+    },
+    {
+      "sample_id": "动作13-1-6",
+      "person_id": 1,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-1-6.npz",
+      "keypoints_sha256": "84947df6516165e99b0f4a747f0c3196954de6e8e7e8a3a65a8c166f1e73a0ab"
+    },
+    {
+      "sample_id": "动作13-10-16",
+      "person_id": 10,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-10-16.npz",
+      "keypoints_sha256": "ea3174c4b4a85eabc2fc338e763bdc5224dd0a74dce47ffb4dd440b4f12a1184"
+    },
+    {
+      "sample_id": "动作13-10-30",
+      "person_id": 10,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-10-30.npz",
+      "keypoints_sha256": "c0afb3b50b7334d7e6d823a07c931828c21e41ba1d4cf33505db961ce4352deb"
+    },
+    {
+      "sample_id": "动作13-10-44",
+      "person_id": 10,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-10-44.npz",
+      "keypoints_sha256": "242092e5700575c325a68f35875c833eaddb7b91a8fdcc9ebb3e1ad935a56bd8"
+    },
+    {
+      "sample_id": "动作13-10-57",
+      "person_id": 10,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-10-57.npz",
+      "keypoints_sha256": "c74399e7a948c7b4a85b7c391269b5ff486793daea3cff93d6d389d1a93fa4a8"
+    },
+    {
+      "sample_id": "动作13-11-66",
+      "person_id": 11,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-11-66.npz",
+      "keypoints_sha256": "bfc2a28164b7e1e8b675cbdf6b149b3b0d973368d49c7361ebf4e76f4d7e7ae9"
+    },
+    {
+      "sample_id": "动作13-11-67",
+      "person_id": 11,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-11-67.npz",
+      "keypoints_sha256": "a39f235de7c8fc0cd796d4532b90d253a9a8036584c5ecc8cc6b7b8945ba0284"
+    },
+    {
+      "sample_id": "动作13-11-68",
+      "person_id": 11,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-11-68.npz",
+      "keypoints_sha256": "252fa9d2234338e13819c56793b62fb97d1dbc1387b35c357fb21f91a0f2b422"
+    },
+    {
+      "sample_id": "动作13-11-69",
+      "person_id": 11,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-11-69.npz",
+      "keypoints_sha256": "74cd54d2b25627c3c3870988ce46720f4957d66177795b5bc479bf88f0d5477f"
+    },
+    {
+      "sample_id": "动作13-11-70",
+      "person_id": 11,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-11-70.npz",
+      "keypoints_sha256": "6e49e58e89bcb9acf7e40c878286359af5da9b6363fd28c0c731660bd480da31"
+    },
+    {
+      "sample_id": "动作13-12-39",
+      "person_id": 12,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-12-39.npz",
+      "keypoints_sha256": "c10a91b57220973d81566574760027ac4d2e58fccf8e166d265ce5c6b00d2aca"
+    },
+    {
+      "sample_id": "动作13-12-40",
+      "person_id": 12,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-12-40.npz",
+      "keypoints_sha256": "9e3cf025df6f3bc9406cd214e56f91c599abac48bf72f0443cab81acfb15cabe"
+    },
+    {
+      "sample_id": "动作13-12-41",
+      "person_id": 12,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-12-41.npz",
+      "keypoints_sha256": "2333559552357576851a15732a94f366f5559b80016d3dbdfc2b8a8b2f77a984"
+    },
+    {
+      "sample_id": "动作13-12-69",
+      "person_id": 12,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-12-69.npz",
+      "keypoints_sha256": "c0f549bdd634d6e97e72d4718fbf6d73e74e7008058880c431e9fb71c3166410"
+    },
+    {
+      "sample_id": "动作13-12-70",
+      "person_id": 12,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-12-70.npz",
+      "keypoints_sha256": "a06dae2c9b6c5a6d7fb36e8485352422970fa4e568bd0ebebc0cc9e99e0ecc51"
+    },
+    {
+      "sample_id": "动作13-13-28",
+      "person_id": 13,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-13-28.npz",
+      "keypoints_sha256": "436efc52bba004555dd626c694e8715ab96b9531911deb3d92ecd0a228d2c05a"
+    },
+    {
+      "sample_id": "动作13-13-5",
+      "person_id": 13,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-13-5.npz",
+      "keypoints_sha256": "877bcc2af2b5dbda6029ea32ee7ebb3b25c15152e997ecc275b81960f0b8b36b"
+    },
+    {
+      "sample_id": "动作13-3-14",
+      "person_id": 3,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-3-14.npz",
+      "keypoints_sha256": "a7b4f876aac6b68303ed7f157304d94b73409affd43b06d0721274d691d804d6"
+    },
+    {
+      "sample_id": "动作13-3-20",
+      "person_id": 3,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-3-20.npz",
+      "keypoints_sha256": "01ba38fc622f0b920cfd5899e8f644be9b0092b6f7df83890f1b48aae7822240"
+    },
+    {
+      "sample_id": "动作13-3-26",
+      "person_id": 3,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-3-26.npz",
+      "keypoints_sha256": "a0d97b985192003f0edf451ac4b6379b9489f565bbe27ffeaf275b71fb6abf72"
+    },
+    {
+      "sample_id": "动作13-4-27",
+      "person_id": 4,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-4-27.npz",
+      "keypoints_sha256": "0db055f4831e129747bb9630a4dd0ab3642dce169946be2fe0f851b3acecb290"
+    },
+    {
+      "sample_id": "动作13-4-28",
+      "person_id": 4,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-4-28.npz",
+      "keypoints_sha256": "1a9bab766fede0bc01b824979ac6c43c13b3a95d85fedf8c37d0a54a3ffa95a4"
+    },
+    {
+      "sample_id": "动作13-4-42",
+      "person_id": 4,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-4-42.npz",
+      "keypoints_sha256": "fa0fdc6b7e2a7d77e696274afdedfaec803d9a9b0ad4c9fd786c790773efd6e4"
+    },
+    {
+      "sample_id": "动作13-4-69",
+      "person_id": 4,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-4-69.npz",
+      "keypoints_sha256": "743b16715a2f87c16f49958f97edc16325dc3a782858869eb8502a284c5ed80f"
+    },
+    {
+      "sample_id": "动作13-4-70",
+      "person_id": 4,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-4-70.npz",
+      "keypoints_sha256": "90946c5685fc9d64dcbf81449dfcfee48b2fd82b35a8c2703d3dafdf48a288fc"
+    },
+    {
+      "sample_id": "动作13-5-110",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-110.npz",
+      "keypoints_sha256": "944cad62bf6575d5315ce1274f4361f5d1f7cf61abe0b1111b39d03aaaa06b97"
+    },
+    {
+      "sample_id": "动作13-5-14",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-14.npz",
+      "keypoints_sha256": "c886b17ea3365256db4025f9dead6b4941f5a839b5d49a81128e8e2974b43a1c"
+    },
+    {
+      "sample_id": "动作13-5-28",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-28.npz",
+      "keypoints_sha256": "a93dac9073e719942499acd58627431c403be89fceb271200f56c9777cd474a0"
+    },
+    {
+      "sample_id": "动作13-5-42",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-42.npz",
+      "keypoints_sha256": "d62a3fed2511ad4f0adaae7300beb0ce9f891c50559e02d8dbf6bd737722550d"
+    },
+    {
+      "sample_id": "动作13-5-56",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-56.npz",
+      "keypoints_sha256": "860718534526f8add14081568dbe6a19d81f793da24a80a9393438caa7f0b1aa"
+    },
+    {
+      "sample_id": "动作13-5-68",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-68.npz",
+      "keypoints_sha256": "1bcfca426908d79a1f9899cd3810b665951a62cc9c826cd98ad6681a466ec7e5"
+    },
+    {
+      "sample_id": "动作13-5-95",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-95.npz",
+      "keypoints_sha256": "94ec41036a31fb4ac574923710b7fc881ce1ec2e5c9397bd2fd15b75dd33c3cd"
+    },
+    {
+      "sample_id": "动作13-5-96",
+      "person_id": 5,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-5-96.npz",
+      "keypoints_sha256": "c86de2debf7aa7d3442019cca01c3a9676ac1041e536e0c4a04a494a842de8f8"
+    },
+    {
+      "sample_id": "动作13-6-15",
+      "person_id": 6,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-6-15.npz",
+      "keypoints_sha256": "4d250bde868952bd4313c8bb09fc7c1b989148237d400c9032937e84c7a8c616"
+    },
+    {
+      "sample_id": "动作13-6-29",
+      "person_id": 6,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-6-29.npz",
+      "keypoints_sha256": "9ebd69e4b2f35bfb9309b4b15593819fbbd81d8d84f4f36d12036043cd38c451"
+    },
+    {
+      "sample_id": "动作13-6-42",
+      "person_id": 6,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-6-42.npz",
+      "keypoints_sha256": "ac6899417733f33abb0ac2df42d53337d91b40b80ceaeb0fcd88c0d3161f3b23"
+    },
+    {
+      "sample_id": "动作13-8-20",
+      "person_id": 8,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-8-20.npz",
+      "keypoints_sha256": "13b02d38e6bf956ed8552e2a587d19d9fa45913f5698b7df90f6b1e1ae741069"
+    },
+    {
+      "sample_id": "动作13-8-21",
+      "person_id": 8,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-8-21.npz",
+      "keypoints_sha256": "eaf6c139dd58b1b3e338c61bd75192dedad76a74cc0efe9e1748e1309bd7283f"
+    },
+    {
+      "sample_id": "动作13-8-61",
+      "person_id": 8,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-8-61.npz",
+      "keypoints_sha256": "cb2ce805c6e804fe46882df8b0f3f8184d274c135dd21f59848465859dddc5da"
+    },
+    {
+      "sample_id": "动作13-8-62",
+      "person_id": 8,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-8-62.npz",
+      "keypoints_sha256": "82f94b3349383026938ff9911a3617a5a7c96ff88fb546955ce4213efbe182d2"
+    },
+    {
+      "sample_id": "动作13-8-63",
+      "person_id": 8,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-8-63.npz",
+      "keypoints_sha256": "a88ea1b8ba15270ef477c0db04fa547f7dff79c940a23a67e4e55d093c0f8975"
+    },
+    {
+      "sample_id": "动作13-9-27",
+      "person_id": 9,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-9-27.npz",
+      "keypoints_sha256": "8f84d037754f1cb577d8c145f783ffcbccfd31328057cd0dbcc3dd30c546b4ec"
+    },
+    {
+      "sample_id": "动作13-9-28",
+      "person_id": 9,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-9-28.npz",
+      "keypoints_sha256": "0ef0d554a619b826fbd417237bb8e76fe69bd46f74146478f86840477b7a47f5"
+    },
+    {
+      "sample_id": "动作13-9-68",
+      "person_id": 9,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-9-68.npz",
+      "keypoints_sha256": "b9eaa54c7da226072ea258d5d6963ebeeb383cea93246a53a2a4eaf15674a139"
+    },
+    {
+      "sample_id": "动作13-9-69",
+      "person_id": 9,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-9-69.npz",
+      "keypoints_sha256": "703968f578b8a66acf252720336c6597c6d2417cec7d16fd5c98b4136e306c7a"
+    },
+    {
+      "sample_id": "动作13-9-70",
+      "person_id": 9,
+      "action_idx": 13,
+      "role": "subject",
+      "keypoints": "13/动作13-9-70.npz",
+      "keypoints_sha256": "8655b345c532133e2e60775c7bcf5d9be257e2bd01eda274b4bd096a22762a3d"
+    },
+    {
+      "sample_id": "standard_8",
+      "person_id": null,
+      "action_idx": 8,
+      "role": "reference",
+      "keypoints": "8/standard_8.npz",
+      "keypoints_sha256": "1b97d0f24aa89a52c21000079c4a5b4e4a9529c59542bdd2f4f312201d5e7c76"
+    },
+    {
+      "sample_id": "动作8-1-23",
+      "person_id": 1,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-1-23.npz",
+      "keypoints_sha256": "9880c1d5d3e2a14f374ec3a4dc736a708d570d004912d7b7e05e89b9c6c76158"
+    },
+    {
+      "sample_id": "动作8-1-34",
+      "person_id": 1,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-1-34.npz",
+      "keypoints_sha256": "0f9e931bee5dd17c841c3e67da06048c68af9df95f8378879efd1651b41dd216"
+    },
+    {
+      "sample_id": "动作8-1-4",
+      "person_id": 1,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-1-4.npz",
+      "keypoints_sha256": "0263f47765f085a1188707fcdd18f69a32a1cfa3bbe7605c5e3f2fa28404bc82"
+    },
+    {
+      "sample_id": "动作8-10-11",
+      "person_id": 10,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-10-11.npz",
+      "keypoints_sha256": "cf5e1e8d3f9a77bab6e89331eab3f45793171775750969cd4ebe2198521dd4e7"
+    },
+    {
+      "sample_id": "动作8-10-25",
+      "person_id": 10,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-10-25.npz",
+      "keypoints_sha256": "e1aabb8ca42b2ad669a41b94ea26945b4a383486c52ff6e42edd0cf44270fed8"
+    },
+    {
+      "sample_id": "动作8-10-39",
+      "person_id": 10,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-10-39.npz",
+      "keypoints_sha256": "30d81fb4834f30634875bcdaeb46e2d44de0cc77fc800e8ff2ac0be07dd38efb"
+    },
+    {
+      "sample_id": "动作8-10-52",
+      "person_id": 10,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-10-52.npz",
+      "keypoints_sha256": "aa1495d65b3e91f413acf2fe51399e5e1574c710e2ced574270bdb9d1d059703"
+    },
+    {
+      "sample_id": "动作8-11-17",
+      "person_id": 11,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-11-17.npz",
+      "keypoints_sha256": "2d81b7eb2b4603972d7972eada4e221aa20fafcae4b8d44923ba1274bcc34c01"
+    },
+    {
+      "sample_id": "动作8-11-18",
+      "person_id": 11,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-11-18.npz",
+      "keypoints_sha256": "8929b22836400b95de2c76ce3412f1aed7a7035efdb7a83350baaf481f7f0649"
+    },
+    {
+      "sample_id": "动作8-11-51",
+      "person_id": 11,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-11-51.npz",
+      "keypoints_sha256": "e0a2d72a95bf05b79e31a189acf1827037070ccdfdcc515c2a9f076bb3577439"
+    },
+    {
+      "sample_id": "动作8-11-52",
+      "person_id": 11,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-11-52.npz",
+      "keypoints_sha256": "ee74ecc35383de672960a4cdcf0af6897e8a38f6267643b877376ea08faf617e"
+    },
+    {
+      "sample_id": "动作8-11-53",
+      "person_id": 11,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-11-53.npz",
+      "keypoints_sha256": "b8c9692af2ed35e1cc0b64baa84d6133aa9a2c630cfb39a6d56261c31b9b31a1"
+    },
+    {
+      "sample_id": "动作8-12-25",
+      "person_id": 12,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-12-25.npz",
+      "keypoints_sha256": "4dedaf742ced2c6ee92a87a870548fee1001af23b386f8959231781409757653"
+    },
+    {
+      "sample_id": "动作8-12-26",
+      "person_id": 12,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-12-26.npz",
+      "keypoints_sha256": "bdee50a71e2314ce108a1155e0056ff87b50f3f1b516002c9663f669a895e20e"
+    },
+    {
+      "sample_id": "动作8-12-27",
+      "person_id": 12,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-12-27.npz",
+      "keypoints_sha256": "cf4e11a01eb967c27afd9fb10b7a26d6ed0168ec84b4b65cfd7223a71b8b70d9"
+    },
+    {
+      "sample_id": "动作8-12-58",
+      "person_id": 12,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-12-58.npz",
+      "keypoints_sha256": "0cf4912ce49d0c152fd8a0856faeea52b72b46b1b8ac5a4f09d846ded588a894"
+    },
+    {
+      "sample_id": "动作8-12-59",
+      "person_id": 12,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-12-59.npz",
+      "keypoints_sha256": "ed52b4c581d46eaf64c281c24799c9357f868e047adf8acdd7748a37f4ef5206"
+    },
+    {
+      "sample_id": "动作8-13-18",
+      "person_id": 13,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-13-18.npz",
+      "keypoints_sha256": "584b5a2491e6d8894ee8d3f67864af8997c586335e1f8141d8f93dfe83e64f1a"
+    },
+    {
+      "sample_id": "动作8-13-19",
+      "person_id": 13,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-13-19.npz",
+      "keypoints_sha256": "c28ae150c95d618e4c286849814c0be07584fbeb18544774defdb382dced47c5"
+    },
+    {
+      "sample_id": "动作8-3-19",
+      "person_id": 3,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-3-19.npz",
+      "keypoints_sha256": "269f16c2f419f5f477fd75436717e8a1491af9011f80367e1f794bb36f000207"
+    },
+    {
+      "sample_id": "动作8-3-34",
+      "person_id": 3,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-3-34.npz",
+      "keypoints_sha256": "6e631a9eff3d97fde10d489c1e428dd03ef55439b6ce9e67804612617b3a2ccd"
+    },
+    {
+      "sample_id": "动作8-3-6",
+      "person_id": 3,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-3-6.npz",
+      "keypoints_sha256": "b6bf06102bcfa0abef67aac341e802885962258205ecb87d62e290e2dec3a256"
+    },
+    {
+      "sample_id": "动作8-4-17",
+      "person_id": 4,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-4-17.npz",
+      "keypoints_sha256": "4f1201e5a17d22f2134700a6bda968eb23743120ad509532f3172251181208a4"
+    },
+    {
+      "sample_id": "动作8-4-18",
+      "person_id": 4,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-4-18.npz",
+      "keypoints_sha256": "a41b39bec9e86011835b197a62f2a674f60aaca339a0c865d037f147422582bd"
+    },
+    {
+      "sample_id": "动作8-4-37",
+      "person_id": 4,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-4-37.npz",
+      "keypoints_sha256": "729124d32d2f12458a495655c109ab208ed74b6a8f8c7aab6baca9e484bb92ac"
+    },
+    {
+      "sample_id": "动作8-4-59",
+      "person_id": 4,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-4-59.npz",
+      "keypoints_sha256": "88c8fe7a2170dae3d47742299237fe88177473747fdcca4eb7be9dee4c332ece"
+    },
+    {
+      "sample_id": "动作8-4-60",
+      "person_id": 4,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-4-60.npz",
+      "keypoints_sha256": "e323e381015b66d808a0bd402625dfebaf4c704941dec67ab1304a402a4f5c1a"
+    },
+    {
+      "sample_id": "动作8-5-105",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-105.npz",
+      "keypoints_sha256": "b55b8ea64a243f1efec57c9d9a2ee397f2beb481f264f7857fb5fae54af834db"
+    },
+    {
+      "sample_id": "动作8-5-23",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-23.npz",
+      "keypoints_sha256": "cfc51f41c201bc098ea5f0a216eb32aff9998e2301c6af648db30eeceef8e048"
+    },
+    {
+      "sample_id": "动作8-5-37",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-37.npz",
+      "keypoints_sha256": "feed9d462d95101d46f048c0f7fd9760344b44a89c7b7a15d88be9ac64d12ea8"
+    },
+    {
+      "sample_id": "动作8-5-51",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-51.npz",
+      "keypoints_sha256": "b2027ad3e2ba02bcf3079e663407f861896a27dbca27bdfc630f6e909c46be1f"
+    },
+    {
+      "sample_id": "动作8-5-63",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-63.npz",
+      "keypoints_sha256": "4cf1a296f668d3ce7a6d05d1d22e7b13d466f14d05f43c47c718bb4a913dd31f"
+    },
+    {
+      "sample_id": "动作8-5-85",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-85.npz",
+      "keypoints_sha256": "05941a95109d4d1ae7656d962dbec854fc090bd3d24abff5f59dd9a68ce782d9"
+    },
+    {
+      "sample_id": "动作8-5-86",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-86.npz",
+      "keypoints_sha256": "fe613118dc73d74886ed8d65a851b49d9faa5f604bbc8d6efaefd913fab4397c"
+    },
+    {
+      "sample_id": "动作8-5-9",
+      "person_id": 5,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-5-9.npz",
+      "keypoints_sha256": "7951ac4042ae4bfc1a6f68866f134a97e2e10ec393f55fa5590ea58a624c0281"
+    },
+    {
+      "sample_id": "动作8-6-10",
+      "person_id": 6,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-6-10.npz",
+      "keypoints_sha256": "75251a005610fa9d6bd36201a494279f870ad78b441bca5b709db361b9979794"
+    },
+    {
+      "sample_id": "动作8-6-24",
+      "person_id": 6,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-6-24.npz",
+      "keypoints_sha256": "dc0b1eca29e8f760d21698289bcec3b0660ad334eba95b3644d26b83fb36c11b"
+    },
+    {
+      "sample_id": "动作8-6-37",
+      "person_id": 6,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-6-37.npz",
+      "keypoints_sha256": "74698e73ce4117d284b7915f1f762d1a48ad3d7b552676efd33357fffc95d887"
+    },
+    {
+      "sample_id": "动作8-8-10",
+      "person_id": 8,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-8-10.npz",
+      "keypoints_sha256": "b65ae1938584afdc13f54045a63948bd83b4913468d50fe9e289457fcc2ff6fd"
+    },
+    {
+      "sample_id": "动作8-8-11",
+      "person_id": 8,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-8-11.npz",
+      "keypoints_sha256": "3a6384cf000753d6c32264b41526b55af23583bb701c32fde0447e0e719749d6"
+    },
+    {
+      "sample_id": "动作8-8-46",
+      "person_id": 8,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-8-46.npz",
+      "keypoints_sha256": "d75f903138596445a00c32cabd3ddf9bb134a294eebf28c39fef3fc5c0fc480a"
+    },
+    {
+      "sample_id": "动作8-8-47",
+      "person_id": 8,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-8-47.npz",
+      "keypoints_sha256": "aeef365ed48f10808c859d821cfabaa0b14dd24d0d63dedbc784681e12374f93"
+    },
+    {
+      "sample_id": "动作8-8-48",
+      "person_id": 8,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-8-48.npz",
+      "keypoints_sha256": "59fa9c0b273ac799514554d24d8d0c90884fb55950bf3cf21d5e210e2d307a1e"
+    },
+    {
+      "sample_id": "动作8-9-17",
+      "person_id": 9,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-9-17.npz",
+      "keypoints_sha256": "48e5bcb3cd77710f6cb40971ccd9b06e964003c610c5041d08472b68bf4858fb"
+    },
+    {
+      "sample_id": "动作8-9-18",
+      "person_id": 9,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-9-18.npz",
+      "keypoints_sha256": "8bb6168da280f56eda8954b14d53c11dfabaf22828101563e3325723ab69cd32"
+    },
+    {
+      "sample_id": "动作8-9-53",
+      "person_id": 9,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-9-53.npz",
+      "keypoints_sha256": "abdacaf49caa8f74dbd47292a80db6d585a27561bf4a03e34e9c8e1165c8c281"
+    },
+    {
+      "sample_id": "动作8-9-54",
+      "person_id": 9,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-9-54.npz",
+      "keypoints_sha256": "85d4a0ccf9abb82a25c42af23113c9fac090b3fcc95f4a966f9d37512a55b1ee"
+    },
+    {
+      "sample_id": "动作8-9-55",
+      "person_id": 9,
+      "action_idx": 8,
+      "role": "subject",
+      "keypoints": "8/动作8-9-55.npz",
+      "keypoints_sha256": "d68eb10aa090f8ed6d21f1e804a891d509a1b4e8761513de7c459de710d5fd17"
+    },
+    {
+      "sample_id": "standard_9",
+      "person_id": null,
+      "action_idx": 9,
+      "role": "reference",
+      "keypoints": "9/standard_9.npz",
+      "keypoints_sha256": "24d6196f31ec59f4dfe06447fe1388b21a92f564d357a61d2af6ed3e2ee967a6"
+    },
+    {
+      "sample_id": "动作9-1-12",
+      "person_id": 1,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-1-12.npz",
+      "keypoints_sha256": "349030abb314c70255883f035a666dbbc15ca98413dff2af23b3d3d092727634"
+    },
+    {
+      "sample_id": "动作9-1-17",
+      "person_id": 1,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-1-17.npz",
+      "keypoints_sha256": "8c4ac06a0e2538afee48c69da02d9ddc678bcb0c8d1b52017a9a92f32f27b1e1"
+    },
+    {
+      "sample_id": "动作9-1-19",
+      "person_id": 1,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-1-19.npz",
+      "keypoints_sha256": "53916ca8ffc133ef780843e6ac83faa9f2360278cec2fa07a4a05d7d6f286870"
+    },
+    {
+      "sample_id": "动作9-10-12",
+      "person_id": 10,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-10-12.npz",
+      "keypoints_sha256": "a9ea5f26078b9267c3fe8997df30b03af1a8b3c047ad205f46dcee07aaa83529"
+    },
+    {
+      "sample_id": "动作9-10-26",
+      "person_id": 10,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-10-26.npz",
+      "keypoints_sha256": "02f72ee5113b0765882d79717db93bb551fd88344e0e38948ac788f5cd8ffd97"
+    },
+    {
+      "sample_id": "动作9-10-40",
+      "person_id": 10,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-10-40.npz",
+      "keypoints_sha256": "680f470f1b883eaecdd5a21b2d9341699d40d45f843a0abebc488e8077ebef96"
+    },
+    {
+      "sample_id": "动作9-10-53",
+      "person_id": 10,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-10-53.npz",
+      "keypoints_sha256": "f661ae5c1dbdd6ff12c2794fe71ba8319421a65fb52090683f3911ebe1638423"
+    },
+    {
+      "sample_id": "动作9-11-19",
+      "person_id": 11,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-11-19.npz",
+      "keypoints_sha256": "39d3fa322a9bdc94fbe24d3d8aec4499ff72eceed715a0c0f830267fb8d316cd"
+    },
+    {
+      "sample_id": "动作9-11-20",
+      "person_id": 11,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-11-20.npz",
+      "keypoints_sha256": "b92004228ef0323339b794d9ea8a5adf61e153d96238c94bfa6cb2b007b1d024"
+    },
+    {
+      "sample_id": "动作9-11-54",
+      "person_id": 11,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-11-54.npz",
+      "keypoints_sha256": "3064e9c0813bc5a8bd4055f821d6d705f4f728c2c4a547aae16d76fc80e93386"
+    },
+    {
+      "sample_id": "动作9-11-55",
+      "person_id": 11,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-11-55.npz",
+      "keypoints_sha256": "af586166f687d22311f36d7d96e8f7d4e2cf6018294f5197d1d0cab9185e2066"
+    },
+    {
+      "sample_id": "动作9-11-56",
+      "person_id": 11,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-11-56.npz",
+      "keypoints_sha256": "7a7d7229e48a584266432555b09fecea1858852f3d61e71dde3ddbaebbbd7f0a"
+    },
+    {
+      "sample_id": "动作9-12-28",
+      "person_id": 12,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-12-28.npz",
+      "keypoints_sha256": "c0ccd106c76606a17f37ce2db27726b2c6d021c92b2fc49e25a6ea68c4d18b00"
+    },
+    {
+      "sample_id": "动作9-12-29",
+      "person_id": 12,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-12-29.npz",
+      "keypoints_sha256": "f9166c66dcbb234dae6b23a1f3c90be72160e87024e7b64fcf07af8f1ac6d5e9"
+    },
+    {
+      "sample_id": "动作9-12-30",
+      "person_id": 12,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-12-30.npz",
+      "keypoints_sha256": "8066cbde4771689a7c524a9f6edae4e042c352008483fd85fd5df15e6a0b8110"
+    },
+    {
+      "sample_id": "动作9-12-60",
+      "person_id": 12,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-12-60.npz",
+      "keypoints_sha256": "a628fc4b83e03a10ffc98c94dac9840273f505076baf427ffffc9970ca36a61d"
+    },
+    {
+      "sample_id": "动作9-12-61",
+      "person_id": 12,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-12-61.npz",
+      "keypoints_sha256": "e886a5393d3f781acad3592ed6c6a7756e3c647ae590e128d16999a6ebb49cc6"
+    },
+    {
+      "sample_id": "动作9-13-20",
+      "person_id": 13,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-13-20.npz",
+      "keypoints_sha256": "d03965df18029f6edaacf4bf5da5fab242cf6749bd26b59239afd1389a542efd"
+    },
+    {
+      "sample_id": "动作9-13-21",
+      "person_id": 13,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-13-21.npz",
+      "keypoints_sha256": "6ab22f6b6c7571b5998bd51c34a10dd994091081e57829676175a08326328a4f"
+    },
+    {
+      "sample_id": "动作9-3-16",
+      "person_id": 3,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-3-16.npz",
+      "keypoints_sha256": "4d70d3ef8db3006305d8d83fc7b61086662991ffad246b422084fe22c4df67c5"
+    },
+    {
+      "sample_id": "动作9-3-37",
+      "person_id": 3,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-3-37.npz",
+      "keypoints_sha256": "3e5667739f167b514918ef69abd163d0cfab75b56b54ca9be9fc21a0a2812b52"
+    },
+    {
+      "sample_id": "动作9-3-41",
+      "person_id": 3,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-3-41.npz",
+      "keypoints_sha256": "44339da246c178b7c8ff77f23bc7146a679203de000fd7115d6411688db145a3"
+    },
+    {
+      "sample_id": "动作9-4-19",
+      "person_id": 4,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-4-19.npz",
+      "keypoints_sha256": "dc48c5490fb8dccdf84673ade8e5affe6c9ba97ff2eeeb9b20df2489d22e4d2d"
+    },
+    {
+      "sample_id": "动作9-4-20",
+      "person_id": 4,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-4-20.npz",
+      "keypoints_sha256": "2ab33ce47dd4ca5c0b8ac9e9e897cce167eeab1289d23a95e719aaa3492fdd79"
+    },
+    {
+      "sample_id": "动作9-4-38",
+      "person_id": 4,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-4-38.npz",
+      "keypoints_sha256": "be2b1733fd1cbaee29e91689d4fe9c366624e45f3077b77b38ad0d51e7bfdde5"
+    },
+    {
+      "sample_id": "动作9-4-61",
+      "person_id": 4,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-4-61.npz",
+      "keypoints_sha256": "27b5171af0ec677f58613b46b89dbc6f8b85a2097480ba6e15750a7aa0463aa6"
+    },
+    {
+      "sample_id": "动作9-4-62",
+      "person_id": 4,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-4-62.npz",
+      "keypoints_sha256": "66c292a4649db082e74ac44d919cdbede0899e039195cdf97e7f2bd44736e2f1"
+    },
+    {
+      "sample_id": "动作9-5-10",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-10.npz",
+      "keypoints_sha256": "945e360843c752217573d88f03eeb3bac7f94d842ff6f47241bd4d4b509a36cc"
+    },
+    {
+      "sample_id": "动作9-5-106",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-106.npz",
+      "keypoints_sha256": "8d5beff04801d59a06a3f77b58b25a67c6648d3a0dc61550ee87d7d492735830"
+    },
+    {
+      "sample_id": "动作9-5-24",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-24.npz",
+      "keypoints_sha256": "d739b7953c62e92d3f83040f4115e6af43ec3e2cdcef01945c2ae468379ea0f1"
+    },
+    {
+      "sample_id": "动作9-5-38",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-38.npz",
+      "keypoints_sha256": "bf443b300df17cbdc082f7d0073b11052c6c7d449acbedb757723d51e5ba775a"
+    },
+    {
+      "sample_id": "动作9-5-52",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-52.npz",
+      "keypoints_sha256": "e081c385dbd486f4aa937c230c1df88b44633168e2eb9da8ddbf922a00628fc2"
+    },
+    {
+      "sample_id": "动作9-5-64",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-64.npz",
+      "keypoints_sha256": "915305638e920f772c5a9e68456f93052cfa5b98165c42774d754d1c6dcf997f"
+    },
+    {
+      "sample_id": "动作9-5-87",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-87.npz",
+      "keypoints_sha256": "740e94b2d215725c96f5c6a20ccb9421d8f91552931540f1f5a53ef0a0a646f0"
+    },
+    {
+      "sample_id": "动作9-5-88",
+      "person_id": 5,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-5-88.npz",
+      "keypoints_sha256": "bf8ee90b392b74d5b5b4b19841cc60882e25bcee874260fbd69d5ff473f4bfe2"
+    },
+    {
+      "sample_id": "动作9-6-11",
+      "person_id": 6,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-6-11.npz",
+      "keypoints_sha256": "42d3406cb5767d518c2c186799468b2c72efab5d3d469dda0dcc2b47a7e99e80"
+    },
+    {
+      "sample_id": "动作9-6-25",
+      "person_id": 6,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-6-25.npz",
+      "keypoints_sha256": "7fefed2d42b81bc13d9b2b2fe489b4c8da9cf1af7c969f8a03eec33ca0a419c2"
+    },
+    {
+      "sample_id": "动作9-6-38",
+      "person_id": 6,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-6-38.npz",
+      "keypoints_sha256": "0b831b053ed9dc5ae1d07f791d0d43ea1d68551bab09008e5e72af10ba906161"
+    },
+    {
+      "sample_id": "动作9-8-12",
+      "person_id": 8,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-8-12.npz",
+      "keypoints_sha256": "a4bf1f35c044a32a5f8a15d4d35b63e7bfa99da92e3a748f281c81107cf122f8"
+    },
+    {
+      "sample_id": "动作9-8-13",
+      "person_id": 8,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-8-13.npz",
+      "keypoints_sha256": "312ddf961036207df10695771f7db66fa0e69083dc7f20f033bf41c1ae290f55"
+    },
+    {
+      "sample_id": "动作9-8-49",
+      "person_id": 8,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-8-49.npz",
+      "keypoints_sha256": "3c685673c14a3c8999484b99b5cfde3f180f265ee5bea2ee0e7474036c66e6a0"
+    },
+    {
+      "sample_id": "动作9-8-50",
+      "person_id": 8,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-8-50.npz",
+      "keypoints_sha256": "e7d64e8d86833b3b7b35174d762415dda1c54f44e5eefa4661db907b7c3ebd7e"
+    },
+    {
+      "sample_id": "动作9-8-51",
+      "person_id": 8,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-8-51.npz",
+      "keypoints_sha256": "f3563eb36b3dd15b4ff075cd76fddae475c715d73ff7a2d4ffe677d0ec19eea5"
+    },
+    {
+      "sample_id": "动作9-9-19",
+      "person_id": 9,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-9-19.npz",
+      "keypoints_sha256": "116e26278fc6085c3e7b5ccccdfb0d53cafaea53434ce312116eb2341659da15"
+    },
+    {
+      "sample_id": "动作9-9-20",
+      "person_id": 9,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-9-20.npz",
+      "keypoints_sha256": "448155497f4474f201c19bc20397b9a7dc060fdf88d993063cb96b56c8975afa"
+    },
+    {
+      "sample_id": "动作9-9-56",
+      "person_id": 9,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-9-56.npz",
+      "keypoints_sha256": "5ba4700f32e97002268d5f6ceaec065b3027f4c61fc0778bfa7f18029d67aeeb"
+    },
+    {
+      "sample_id": "动作9-9-57",
+      "person_id": 9,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-9-57.npz",
+      "keypoints_sha256": "7f673501816bec4a9f9710d19ea30189a799f55ac4cffea47d6b4c654c7c6c64"
+    },
+    {
+      "sample_id": "动作9-9-58",
+      "person_id": 9,
+      "action_idx": 9,
+      "role": "subject",
+      "keypoints": "9/动作9-9-58.npz",
+      "keypoints_sha256": "28eec54d0b99caa254551c7f19eca75dac3a9f7553cbb0c72785b1cfeb2882de"
+    }
+  ]
+}

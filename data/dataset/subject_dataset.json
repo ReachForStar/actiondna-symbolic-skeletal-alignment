@@ -1,0 +1,1922 @@
+[
+  {
+    "subject_id": "动作0-1-24",
+    "action_idx": 0,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作0-1-43",
+    "action_idx": 0,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作0-1-5",
+    "action_idx": 0,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作0-10-1",
+    "action_idx": 0,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作0-10-17",
+    "action_idx": 0,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作0-10-3",
+    "action_idx": 0,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作0-10-31",
+    "action_idx": 0,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作0-10-45",
+    "action_idx": 0,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作0-11-1",
+    "action_idx": 0,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作0-11-2",
+    "action_idx": 0,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作0-11-27",
+    "action_idx": 0,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作0-11-28",
+    "action_idx": 0,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作0-11-31",
+    "action_idx": 0,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作0-12-1",
+    "action_idx": 0,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作0-12-2",
+    "action_idx": 0,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作0-12-3",
+    "action_idx": 0,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作0-12-42",
+    "action_idx": 0,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作0-12-43",
+    "action_idx": 0,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作0-13-1",
+    "action_idx": 0,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作0-13-2",
+    "action_idx": 0,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作0-3-24",
+    "action_idx": 0,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作0-3-25",
+    "action_idx": 0,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作0-3-29",
+    "action_idx": 0,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作0-4-1",
+    "action_idx": 0,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作0-4-2",
+    "action_idx": 0,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作0-4-29",
+    "action_idx": 0,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作0-4-43",
+    "action_idx": 0,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作0-4-44",
+    "action_idx": 0,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作0-5-1",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-5-15",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-5-29",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-5-43",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-5-69",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-5-70",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-5-97",
+    "action_idx": 0,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作0-6-16",
+    "action_idx": 0,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作0-6-2",
+    "action_idx": 0,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作0-6-30",
+    "action_idx": 0,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作0-8-22",
+    "action_idx": 0,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作0-8-23",
+    "action_idx": 0,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作0-8-24",
+    "action_idx": 0,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作0-8-64",
+    "action_idx": 0,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作0-8-65",
+    "action_idx": 0,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作0-9-1",
+    "action_idx": 0,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作0-9-2",
+    "action_idx": 0,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作0-9-29",
+    "action_idx": 0,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作0-9-30",
+    "action_idx": 0,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作0-9-31",
+    "action_idx": 0,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作1-1-14",
+    "action_idx": 1,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作1-1-29",
+    "action_idx": 1,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作1-1-36",
+    "action_idx": 1,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作1-10-18",
+    "action_idx": 1,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作1-10-2",
+    "action_idx": 1,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作1-10-32",
+    "action_idx": 1,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作1-10-4",
+    "action_idx": 1,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作1-10-46",
+    "action_idx": 1,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作1-11-29",
+    "action_idx": 1,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作1-11-3",
+    "action_idx": 1,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作1-11-30",
+    "action_idx": 1,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作1-11-31",
+    "action_idx": 1,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作1-11-4",
+    "action_idx": 1,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作1-12-4",
+    "action_idx": 1,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作1-12-44",
+    "action_idx": 1,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作1-12-5",
+    "action_idx": 1,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作1-12-6",
+    "action_idx": 1,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作1-12-68",
+    "action_idx": 1,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作1-13-3",
+    "action_idx": 1,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作1-13-4",
+    "action_idx": 1,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作1-3-31",
+    "action_idx": 1,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作1-3-40",
+    "action_idx": 1,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作1-3-7",
+    "action_idx": 1,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作1-4-3",
+    "action_idx": 1,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作1-4-30",
+    "action_idx": 1,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作1-4-4",
+    "action_idx": 1,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作1-4-45",
+    "action_idx": 1,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作1-4-46",
+    "action_idx": 1,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作1-5-16",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-5-2",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-5-30",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-5-44",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-5-71",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-5-72",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-5-98",
+    "action_idx": 1,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作1-6-17",
+    "action_idx": 1,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作1-6-3",
+    "action_idx": 1,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作1-6-31",
+    "action_idx": 1,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作1-8-25",
+    "action_idx": 1,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作1-8-26",
+    "action_idx": 1,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作1-8-27",
+    "action_idx": 1,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作1-8-66",
+    "action_idx": 1,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作1-8-67",
+    "action_idx": 1,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作1-9-3",
+    "action_idx": 1,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作1-9-32",
+    "action_idx": 1,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作1-9-33",
+    "action_idx": 1,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作1-9-34",
+    "action_idx": 1,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作1-9-4",
+    "action_idx": 1,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作2-1-1",
+    "action_idx": 2,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作2-1-10",
+    "action_idx": 2,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作2-1-40",
+    "action_idx": 2,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作2-10-19",
+    "action_idx": 2,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作2-10-33",
+    "action_idx": 2,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作2-10-47",
+    "action_idx": 2,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作2-10-5",
+    "action_idx": 2,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作2-11-33",
+    "action_idx": 2,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作2-11-34",
+    "action_idx": 2,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作2-11-35",
+    "action_idx": 2,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作2-11-5",
+    "action_idx": 2,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作2-11-6",
+    "action_idx": 2,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作2-12-46",
+    "action_idx": 2,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作2-12-47",
+    "action_idx": 2,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作2-12-7",
+    "action_idx": 2,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作2-12-8",
+    "action_idx": 2,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作2-12-9",
+    "action_idx": 2,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作2-13-6",
+    "action_idx": 2,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作2-13-7",
+    "action_idx": 2,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作2-3-18",
+    "action_idx": 2,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作2-3-36",
+    "action_idx": 2,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作2-3-42",
+    "action_idx": 2,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作2-4-31",
+    "action_idx": 2,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作2-4-47",
+    "action_idx": 2,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作2-4-48",
+    "action_idx": 2,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作2-4-5",
+    "action_idx": 2,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作2-4-6",
+    "action_idx": 2,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作2-5-17",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-3",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-31",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-45",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-57",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-73",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-74",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-5-99",
+    "action_idx": 2,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作2-6-18",
+    "action_idx": 2,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作2-6-32",
+    "action_idx": 2,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作2-6-4",
+    "action_idx": 2,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作2-8-28",
+    "action_idx": 2,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作2-8-29",
+    "action_idx": 2,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作2-8-30",
+    "action_idx": 2,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作2-8-68",
+    "action_idx": 2,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作2-8-69",
+    "action_idx": 2,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作2-9-35",
+    "action_idx": 2,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作2-9-36",
+    "action_idx": 2,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作2-9-37",
+    "action_idx": 2,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作2-9-5",
+    "action_idx": 2,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作2-9-6",
+    "action_idx": 2,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作3-1-33",
+    "action_idx": 3,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作3-1-35",
+    "action_idx": 3,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作3-1-39",
+    "action_idx": 3,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作3-10-20",
+    "action_idx": 3,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作3-10-34",
+    "action_idx": 3,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作3-10-48",
+    "action_idx": 3,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作3-10-6",
+    "action_idx": 3,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作3-11-36",
+    "action_idx": 3,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作3-11-37",
+    "action_idx": 3,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作3-11-38",
+    "action_idx": 3,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作3-11-7",
+    "action_idx": 3,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作3-11-8",
+    "action_idx": 3,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作3-12-10",
+    "action_idx": 3,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作3-12-11",
+    "action_idx": 3,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作3-12-12",
+    "action_idx": 3,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作3-12-48",
+    "action_idx": 3,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作3-12-49",
+    "action_idx": 3,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作3-13-8",
+    "action_idx": 3,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作3-13-9",
+    "action_idx": 3,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作3-3-12",
+    "action_idx": 3,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作3-3-33",
+    "action_idx": 3,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作3-3-9",
+    "action_idx": 3,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作3-4-32",
+    "action_idx": 3,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作3-4-49",
+    "action_idx": 3,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作3-4-50",
+    "action_idx": 3,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作3-4-7",
+    "action_idx": 3,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作3-4-8",
+    "action_idx": 3,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作3-5-100",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-18",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-32",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-4",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-46",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-58",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-75",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-5-76",
+    "action_idx": 3,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作3-6-19",
+    "action_idx": 3,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作3-6-33",
+    "action_idx": 3,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作3-6-5",
+    "action_idx": 3,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作3-8-1",
+    "action_idx": 3,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作3-8-31",
+    "action_idx": 3,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作3-8-32",
+    "action_idx": 3,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作3-8-33",
+    "action_idx": 3,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作3-8-70",
+    "action_idx": 3,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作3-9-38",
+    "action_idx": 3,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作3-9-39",
+    "action_idx": 3,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作3-9-40",
+    "action_idx": 3,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作3-9-7",
+    "action_idx": 3,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作3-9-8",
+    "action_idx": 3,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作4-1-22",
+    "action_idx": 4,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作4-1-31",
+    "action_idx": 4,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作4-1-37",
+    "action_idx": 4,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作4-10-21",
+    "action_idx": 4,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作4-10-35",
+    "action_idx": 4,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作4-10-49",
+    "action_idx": 4,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作4-10-7",
+    "action_idx": 4,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作4-11-10",
+    "action_idx": 4,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作4-11-39",
+    "action_idx": 4,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作4-11-40",
+    "action_idx": 4,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作4-11-41",
+    "action_idx": 4,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作4-11-9",
+    "action_idx": 4,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作4-12-13",
+    "action_idx": 4,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作4-12-14",
+    "action_idx": 4,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作4-12-15",
+    "action_idx": 4,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作4-12-50",
+    "action_idx": 4,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作4-12-51",
+    "action_idx": 4,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作4-13-10",
+    "action_idx": 4,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作4-13-11",
+    "action_idx": 4,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作4-3-10",
+    "action_idx": 4,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作4-3-27",
+    "action_idx": 4,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作4-3-35",
+    "action_idx": 4,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作4-4-10",
+    "action_idx": 4,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作4-4-33",
+    "action_idx": 4,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作4-4-51",
+    "action_idx": 4,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作4-4-52",
+    "action_idx": 4,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作4-4-9",
+    "action_idx": 4,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作4-5-101",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-19",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-33",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-47",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-5",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-59",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-77",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-5-78",
+    "action_idx": 4,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作4-6-20",
+    "action_idx": 4,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作4-6-43",
+    "action_idx": 4,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作4-6-6",
+    "action_idx": 4,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作4-8-2",
+    "action_idx": 4,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作4-8-3",
+    "action_idx": 4,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作4-8-34",
+    "action_idx": 4,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作4-8-35",
+    "action_idx": 4,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作4-8-36",
+    "action_idx": 4,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作4-9-10",
+    "action_idx": 4,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作4-9-41",
+    "action_idx": 4,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作4-9-42",
+    "action_idx": 4,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作4-9-43",
+    "action_idx": 4,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作4-9-9",
+    "action_idx": 4,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作5-1-18",
+    "action_idx": 5,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作5-1-27",
+    "action_idx": 5,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作5-1-30",
+    "action_idx": 5,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作5-10-22",
+    "action_idx": 5,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作5-10-36",
+    "action_idx": 5,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作5-10-50",
+    "action_idx": 5,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作5-10-8",
+    "action_idx": 5,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作5-11-11",
+    "action_idx": 5,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作5-11-12",
+    "action_idx": 5,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作5-11-42",
+    "action_idx": 5,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作5-11-43",
+    "action_idx": 5,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作5-11-44",
+    "action_idx": 5,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作5-12-16",
+    "action_idx": 5,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作5-12-17",
+    "action_idx": 5,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作5-12-18",
+    "action_idx": 5,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作5-12-52",
+    "action_idx": 5,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作5-12-53",
+    "action_idx": 5,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作5-13-12",
+    "action_idx": 5,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作5-13-13",
+    "action_idx": 5,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作5-3-21",
+    "action_idx": 5,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作5-3-22",
+    "action_idx": 5,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作5-3-29",
+    "action_idx": 5,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作5-4-11",
+    "action_idx": 5,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作5-4-12",
+    "action_idx": 5,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作5-4-34",
+    "action_idx": 5,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作5-4-53",
+    "action_idx": 5,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作5-4-54",
+    "action_idx": 5,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作5-5-102",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-20",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-34",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-48",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-6",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-60",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-79",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-5-80",
+    "action_idx": 5,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作5-6-21",
+    "action_idx": 5,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作5-6-34",
+    "action_idx": 5,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作5-6-7",
+    "action_idx": 5,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作5-8-37",
+    "action_idx": 5,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作5-8-38",
+    "action_idx": 5,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作5-8-39",
+    "action_idx": 5,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作5-8-4",
+    "action_idx": 5,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作5-8-5",
+    "action_idx": 5,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作5-9-11",
+    "action_idx": 5,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作5-9-12",
+    "action_idx": 5,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作5-9-44",
+    "action_idx": 5,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作5-9-45",
+    "action_idx": 5,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作5-9-46",
+    "action_idx": 5,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作6-1-16",
+    "action_idx": 6,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作6-1-3",
+    "action_idx": 6,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作6-1-32",
+    "action_idx": 6,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作6-10-23",
+    "action_idx": 6,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作6-10-37",
+    "action_idx": 6,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作6-10-50",
+    "action_idx": 6,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作6-10-9",
+    "action_idx": 6,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作6-11-13",
+    "action_idx": 6,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作6-11-14",
+    "action_idx": 6,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作6-11-45",
+    "action_idx": 6,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作6-11-46",
+    "action_idx": 6,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作6-11-47",
+    "action_idx": 6,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作6-12-19",
+    "action_idx": 6,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作6-12-20",
+    "action_idx": 6,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作6-12-21",
+    "action_idx": 6,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作6-12-54",
+    "action_idx": 6,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作6-12-55",
+    "action_idx": 6,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作6-13-14",
+    "action_idx": 6,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作6-13-15",
+    "action_idx": 6,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作6-3-13",
+    "action_idx": 6,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作6-3-20",
+    "action_idx": 6,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作6-3-28",
+    "action_idx": 6,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作6-4-13",
+    "action_idx": 6,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作6-4-14",
+    "action_idx": 6,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作6-4-35",
+    "action_idx": 6,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作6-4-55",
+    "action_idx": 6,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作6-4-56",
+    "action_idx": 6,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作6-5-103",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-21",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-35",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-49",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-61",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-7",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-81",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-5-82",
+    "action_idx": 6,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作6-6-22",
+    "action_idx": 6,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作6-6-35",
+    "action_idx": 6,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作6-6-8",
+    "action_idx": 6,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作6-8-40",
+    "action_idx": 6,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作6-8-41",
+    "action_idx": 6,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作6-8-42",
+    "action_idx": 6,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作6-8-6",
+    "action_idx": 6,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作6-8-7",
+    "action_idx": 6,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作6-9-13",
+    "action_idx": 6,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作6-9-16",
+    "action_idx": 6,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作6-9-47",
+    "action_idx": 6,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作6-9-48",
+    "action_idx": 6,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作6-9-49",
+    "action_idx": 6,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作7-1-38",
+    "action_idx": 7,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作7-1-7",
+    "action_idx": 7,
+    "person_id": 1
+  },
+  {
+    "subject_id": "动作7-10-10",
+    "action_idx": 7,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作7-10-24",
+    "action_idx": 7,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作7-10-38",
+    "action_idx": 7,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作7-10-51",
+    "action_idx": 7,
+    "person_id": 10
+  },
+  {
+    "subject_id": "动作7-11-15",
+    "action_idx": 7,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作7-11-16",
+    "action_idx": 7,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作7-11-48",
+    "action_idx": 7,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作7-11-49",
+    "action_idx": 7,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作7-11-50",
+    "action_idx": 7,
+    "person_id": 11
+  },
+  {
+    "subject_id": "动作7-12-22",
+    "action_idx": 7,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作7-12-23",
+    "action_idx": 7,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作7-12-24",
+    "action_idx": 7,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作7-12-56",
+    "action_idx": 7,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作7-12-57",
+    "action_idx": 7,
+    "person_id": 12
+  },
+  {
+    "subject_id": "动作7-13-16",
+    "action_idx": 7,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作7-13-17",
+    "action_idx": 7,
+    "person_id": 13
+  },
+  {
+    "subject_id": "动作7-3-1",
+    "action_idx": 7,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作7-3-11",
+    "action_idx": 7,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作7-3-2",
+    "action_idx": 7,
+    "person_id": 3
+  },
+  {
+    "subject_id": "动作7-4-15",
+    "action_idx": 7,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作7-4-16",
+    "action_idx": 7,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作7-4-2",
+    "action_idx": 7,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作7-4-36",
+    "action_idx": 7,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作7-4-57",
+    "action_idx": 7,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作7-4-58",
+    "action_idx": 7,
+    "person_id": 4
+  },
+  {
+    "subject_id": "动作7-5-104",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-22",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-36",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-50",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-62",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-8",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-83",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-5-84",
+    "action_idx": 7,
+    "person_id": 5
+  },
+  {
+    "subject_id": "动作7-6-23",
+    "action_idx": 7,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作7-6-36",
+    "action_idx": 7,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作7-6-9",
+    "action_idx": 7,
+    "person_id": 6
+  },
+  {
+    "subject_id": "动作7-8-43",
+    "action_idx": 7,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作7-8-44",
+    "action_idx": 7,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作7-8-45",
+    "action_idx": 7,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作7-8-8",
+    "action_idx": 7,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作7-8-9",
+    "action_idx": 7,
+    "person_id": 8
+  },
+  {
+    "subject_id": "动作7-9-15",
+    "action_idx": 7,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作7-9-16",
+    "action_idx": 7,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作7-9-50",
+    "action_idx": 7,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作7-9-51",
+    "action_idx": 7,
+    "person_id": 9
+  },
+  {
+    "subject_id": "动作7-9-52",
+    "action_idx": 7,
+    "person_id": 9
+  }
+]

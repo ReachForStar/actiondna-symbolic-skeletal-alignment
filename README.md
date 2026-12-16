@@ -28,7 +28,7 @@ The experiment scripts also cover continuous-coordinate and symbolic baselines, 
 
 ## Data availability
 
-The full research dataset, raw videos, and reference quality scores are not included. The example files contain keypoints extracted from real recordings, with generic filenames and no participant identifiers.
+This private repository includes extracted skeletons, coded participant groups, and dataset reference scores for the paper experiments. Raw videos are excluded. The quick-start examples use generic filenames and omit participant identifiers.
 
 | Example | Action | Input |
 | --- | --- | --- |
@@ -102,3 +102,31 @@ Yongxiang Xu, Yili Shen, Jing Chang, Zhaohang Teng, Luyao Zhang, Peng Wang, Jian
 ## License
 
 The original project code is distributed under the [MIT License](LICENSE). The vendored QAQA implementation is distributed under [Apache-2.0](experiments/qaqa/author/LICENSE). Its upstream revision and local adaptations are recorded in [`origin.json`](experiments/qaqa/author/origin.json).
+
+## Reproduce the paper experiments from keypoints
+
+The files under `data/dataset/` supply the 2D Baduanjin and Wuqinxi inputs and the 3D QAQA inputs. `data/expert-ratings/video_annotations.json` contains the three dataset fields required to join reference scores.
+
+Run from the repository root after installing the dependencies.
+
+```bash
+python -m experiments.qaqa.run \
+  --poses data/dataset/qaqa-h36m \
+  --coverage data/dataset/qaqa-coverage.csv \
+  --minimum-samples 5 \
+  --output outputs/qaqa-full
+python -m experiments.aqa.predict --output outputs/predictions
+python -m experiments.aqa.actiondna_direction_alignment \
+  --actiondna outputs/predictions/scores.csv \
+  --qaqa outputs/qaqa-full/scores.csv \
+  --output outputs/direction
+python -m experiments.aqa.mean_baselines --output outputs/mean-baselines.csv
+python -m experiments.aqa.paper_score_analysis \
+  --predictions outputs/predictions/scores.csv \
+  --qaqa outputs/qaqa-full/scores.csv \
+  --output outputs/score-analysis
+python -m experiments.aqa.run --scene baduanjin --output outputs/baduanjin-full
+python -m experiments.aqa.run --scene wuqinxi --output outputs/wuqinxi-full
+```
+
+The prediction and QAQA commands produce the inputs for the direction-cost and grouped comparisons. The mean baselines use 296 training and validation sequences and evaluate 87 test sequences. Runtime measurements depend on hardware. Video-to-pose extraction requires the original videos.
