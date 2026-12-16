@@ -6,7 +6,7 @@ Code and example inputs for the paper
 
 ActionDNA compares a movement with a demonstration of the same action class. It encodes normalized 2D keypoint displacements as directional symbols and aligns the resulting sequences to calculate keypoint, body-part, and overall scores. The encoding preserves frame indices so a reader can examine where a symbolic difference occurred in the original recording.
 
-[Overview](#overview) · [Repository structure](#repository-structure) · [Data availability](#data-availability) · [Installation](#installation) · [Usage](#usage) · [Results](#results) · [Citation](#citation)
+[Overview](#overview) · [Repository structure](#repository-structure) · [Data availability](#data-availability) · [Installation](#installation) · [Quick start](#run-the-examples) · [Full reproduction](#reproduce-the-paper-experiments-from-keypoints) · [Results](#results) · [Citation](#citation)
 
 ## Overview
 
@@ -24,6 +24,7 @@ The experiment scripts also cover continuous-coordinate and symbolic baselines, 
 | [`experiments/aqa/`](experiments/aqa/) | Scoring, baselines, representation and perturbation analyses |
 | [`experiments/cross_scene/`](experiments/cross_scene/) | Dataset loading and cross-routine evaluation |
 | [`experiments/qaqa/`](experiments/qaqa/) | QAQA reproduction from 3D skeletons, including upstream attribution |
+| [`data/`](data/README.md) | Full experiment inputs and data formats |
 | [`examples/`](examples/) | Six NPZ files organized into three reference–query pairs |
 
 ## Data availability
@@ -64,9 +65,33 @@ python -m experiments.qaqa.run \
 
 The two JSON files contain scores, encoding size, perturbation responses, and symbol differences. A reference-only symbol has a `null` query frame. The QAQA command writes `outputs/qaqa/scores.csv` and anomaly details. Choose unused output filenames when rerunning the 2D examples.
 
-### Run the paper experiment scripts
+### Reproduce the paper experiments from keypoints
 
-Use `python -m <module> --help` for the command-line options. The scripts require the complete inputs for the experiment being run.
+```bash
+python -m experiments.qaqa.run \
+  --poses data/dataset/qaqa-h36m \
+  --coverage data/dataset/qaqa-coverage.csv \
+  --minimum-samples 5 \
+  --output outputs/qaqa-full
+python -m experiments.aqa.predict --output outputs/predictions
+python -m experiments.aqa.actiondna_direction_alignment \
+  --actiondna outputs/predictions/scores.csv \
+  --qaqa outputs/qaqa-full/scores.csv \
+  --output outputs/direction
+python -m experiments.aqa.mean_baselines --output outputs/mean-baselines.csv
+python -m experiments.aqa.paper_score_analysis \
+  --predictions outputs/predictions/scores.csv \
+  --qaqa outputs/qaqa-full/scores.csv \
+  --output outputs/score-analysis
+python -m experiments.aqa.run --scene baduanjin --output outputs/baduanjin-full
+python -m experiments.aqa.run --scene wuqinxi --output outputs/wuqinxi-full
+```
+
+The prediction and QAQA commands produce the inputs for the direction-cost and grouped comparisons. The mean baselines use 296 training and validation sequences and evaluate 87 test sequences. Runtime measurements depend on hardware. Video-to-pose extraction requires the original videos.
+
+### Experiment reference
+
+Use `python -m <module> --help` for the command-line options. See the [data guide](data/README.md) for input paths and fields.
 
 | Experiment | Entry point | Additional inputs |
 | --- | --- | --- |
@@ -103,30 +128,3 @@ Yongxiang Xu, Yili Shen, Jing Chang, Zhaohang Teng, Luyao Zhang, Peng Wang, Jian
 
 The original project code is distributed under the [MIT License](LICENSE). The vendored QAQA implementation is distributed under [Apache-2.0](experiments/qaqa/author/LICENSE). Its upstream revision and local adaptations are recorded in [`origin.json`](experiments/qaqa/author/origin.json).
 
-## Reproduce the paper experiments from keypoints
-
-The files under `data/dataset/` supply the 2D Baduanjin and Wuqinxi inputs and the 3D QAQA inputs. `data/expert-ratings/video_annotations.json` contains the three dataset fields required to join reference scores.
-
-Run from the repository root after installing the dependencies.
-
-```bash
-python -m experiments.qaqa.run \
-  --poses data/dataset/qaqa-h36m \
-  --coverage data/dataset/qaqa-coverage.csv \
-  --minimum-samples 5 \
-  --output outputs/qaqa-full
-python -m experiments.aqa.predict --output outputs/predictions
-python -m experiments.aqa.actiondna_direction_alignment \
-  --actiondna outputs/predictions/scores.csv \
-  --qaqa outputs/qaqa-full/scores.csv \
-  --output outputs/direction
-python -m experiments.aqa.mean_baselines --output outputs/mean-baselines.csv
-python -m experiments.aqa.paper_score_analysis \
-  --predictions outputs/predictions/scores.csv \
-  --qaqa outputs/qaqa-full/scores.csv \
-  --output outputs/score-analysis
-python -m experiments.aqa.run --scene baduanjin --output outputs/baduanjin-full
-python -m experiments.aqa.run --scene wuqinxi --output outputs/wuqinxi-full
-```
-
-The prediction and QAQA commands produce the inputs for the direction-cost and grouped comparisons. The mean baselines use 296 training and validation sequences and evaluate 87 test sequences. Runtime measurements depend on hardware. Video-to-pose extraction requires the original videos.
