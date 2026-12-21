@@ -29,7 +29,7 @@ The experiment scripts also cover continuous-coordinate and symbolic baselines, 
 
 ## Data availability
 
-This private repository includes extracted skeletons, coded participant groups, and dataset reference scores for the paper experiments. Raw videos are excluded. The quick-start examples use generic filenames and omit participant identifiers.
+This repository includes extracted skeletons, coded participant groups, and dataset reference scores for the paper experiments. Raw videos are excluded. The quick-start examples use generic filenames and omit participant identifiers.
 
 | Example | Action | Input |
 | --- | --- | --- |
